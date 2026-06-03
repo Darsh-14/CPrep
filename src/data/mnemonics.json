@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mn1", "highFreq": true,
+    "phrase": { "en": "Some People Can Fly", "hi": "SPCF — कुछ लोग उड़ सकते हैं" },
+    "for": { "en": "Piaget's 4 Stages of Cognitive Development", "hi": "पियाजे की संज्ञानात्मक विकास की 4 अवस्थाएँ" },
+    "expansion": { "en": "S = Sensorimotor (0–2 yrs)\nP = Preoperational (2–7 yrs)\nC = Concrete Operational (7–11 yrs)\nF = Formal Operational (11+ yrs)", "hi": "S = संवेदी-गतिक (0-2 वर्ष)\nP = पूर्व-संक्रियात्मक (2-7 वर्ष)\nC = मूर्त संक्रियात्मक (7-11 वर्ष)\nF = औपचारिक संक्रियात्मक (11+ वर्ष)" },
+    "tip": { "en": "If the child is playing alone with blocks = Piaget. If the teacher is helping the child = Vygotsky.", "hi": "यदि बच्चा अकेले ब्लॉकों से खेल रहा है = पियाजे। यदि शिक्षक बच्चे की मदद कर रहा है = वायगोत्स्की।" }
+  },
+  {
+    "id": "mn2", "highFreq": true,
+    "phrase": { "en": "ZSM-L (Zone mein Support, Master ke saath, Language se)", "hi": "ZSM-L (ज़ोन में सपोर्ट, मास्टर के साथ, लैंग्वेज से)" },
+    "for": { "en": "Vygotsky's Key Concepts", "hi": "वायगोत्स्की की मुख्य अवधारणाएँ" },
+    "expansion": { "en": "Z = Zone of Proximal Development (ZPD)\nS = Scaffolding (temporary support)\nM = More Knowledgeable Other (MKO)\nL = Language as cognitive tool", "hi": "Z = निकटतम विकास क्षेत्र (ZPD)\nS = पाड़ (अस्थायी सहायता)\nM = अधिक जानकार अन्य (MKO)\nL = संज्ञानात्मक उपकरण के रूप में भाषा" },
+    "tip": { "en": "Vygotsky = Social learning. Always look for 'collaboration' or 'guidance' keywords in questions.", "hi": "वायगोत्स्की = सामाजिक अधिगम। प्रश्नों में 'सहयोग' या 'मार्गदर्शन' शब्दों को देखें।" }
+  },
+  {
+    "id": "mn3", "highFreq": true,
+    "phrase": { "en": "PGJ — Punishment → Good → Justice", "hi": "PGJ — दंड → अच्छा → न्याय" },
+    "for": { "en": "Kohlberg's 3 Levels of Moral Development", "hi": "कोहलबर्ग के नैतिक विकास के 3 स्तर" },
+    "expansion": { "en": "P = Pre-Conventional (Fear of Punishment & Self-interest)\nG = Conventional (Good Boy/Girl & Law/Order)\nJ = Post-Conventional (Social Contract & Universal Justice)", "hi": "P = पूर्व-परंपरागत (दंड का भय और स्वार्थ)\nG = परंपरागत (अच्छा लड़का/लड़की और कानून/व्यवस्था)\nJ = उत्तर-परंपरागत (सामाजिक अनुबंध और सार्वभौमिक न्याय)" },
+    "tip": { "en": "Remember: Self → Society → Universal. Progression from selfish to selfless.", "hi": "याद रखें: स्व → समाज → सार्वभौमिक। स्वार्थी से निःस्वार्थ की ओर प्रगति।" }
+  },
+  {
+    "id": "mn4", "highFreq": true,
+    "phrase": { "en": "LSRW", "hi": "LSRW — सुनो, बोलो, पढ़ो, लिखो" },
+    "for": { "en": "Order of Language Skills Development", "hi": "भाषा कौशल विकास का क्रम" },
+    "expansion": { "en": "L = Listening (first skill)\nS = Speaking\nR = Reading\nW = Writing (last skill)", "hi": "L = श्रवण (पहला कौशल)\nS = वाचन\nR = पठन\nW = लेखन (अंतिम कौशल)" },
+    "tip": { "en": "Think of how a baby learns: first hears, then speaks, then learns to read, finally writes.", "hi": "सोचें बच्चा कैसे सीखता है: पहले सुनता है, फिर बोलता है, फिर पढ़ना सीखता है, अंत में लिखता है।" }
+  },
+  {
+    "id": "mn5", "highFreq": false,
+    "phrase": { "en": "SOS — Thorndike's Laws", "hi": "SOS — थॉर्नडाइक के नियम" },
+    "for": { "en": "Thorndike's 3 Laws of Learning", "hi": "थॉर्नडाइक के अधिगम के 3 नियम" },
+    "expansion": { "en": "S = Satisfaction → Law of Effect (satisfying = repeated)\nO = Open/Ready → Law of Readiness (ready = learns better)\nS = Stamping → Law of Exercise (practice = stronger)", "hi": "S = संतोष → प्रभाव का नियम (संतोषजनक = दोहराया जाता है)\nO = खुला/तैयार → तत्परता का नियम (तैयार = बेहतर सीखता है)\nS = मुद्रण → अभ्यास का नियम (अभ्यास = मजबूत)" },
+    "tip": { "en": "Thorndike used cats in puzzle boxes. His approach is Connectionism — stimulus-response bonds.", "hi": "थॉर्नडाइक ने पहेली बक्सों में बिल्लियों का उपयोग किया। उनका दृष्टिकोण संयोजनवाद है — उद्दीपक-प्रतिक्रिया बंधन।" }
+  },
+  {
+    "id": "mn6", "highFreq": false,
+    "phrase": { "en": "BOBO = Bandura", "hi": "BOBO = बंदूरा" },
+    "for": { "en": "Bandura's Observational Learning", "hi": "बंदूरा का अवलोकन अधिगम" },
+    "expansion": { "en": "BOBO doll experiment → Children observe → Children imitate\nKey: Attention → Retention → Reproduction → Motivation", "hi": "BOBO गुड़िया प्रयोग → बच्चे देखते हैं → बच्चे अनुकरण करते हैं\nमुख्य: ध्यान → धारण → पुनरुत्पादन → प्रेरणा" },
+    "tip": { "en": "Bandura = Observation + Imitation. No direct reinforcement needed — just watching is enough.", "hi": "बंदूरा = अवलोकन + अनुकरण। प्रत्यक्ष पुनर्बलन जरूरी नहीं — बस देखना काफी है।" }
+  },
+  {
+    "id": "mn7", "highFreq": true,
+    "phrase": { "en": "CCE = Continuous + Comprehensive + Evaluation", "hi": "CCE = सतत + व्यापक + मूल्यांकन" },
+    "for": { "en": "Assessment Framework", "hi": "मूल्यांकन ढाँचा" },
+    "expansion": { "en": "Continuous = Regular, ongoing (not just exams)\nComprehensive = Scholastic + Co-scholastic\nFormative (during learning) vs Summative (after learning)", "hi": "सतत = नियमित, चालू (केवल परीक्षा नहीं)\nव्यापक = शैक्षिक + सह-शैक्षिक\nरचनात्मक (सीखने के दौरान) बनाम योगात्मक (सीखने के बाद)" },
+    "tip": { "en": "Assessment FOR Learning = Formative. Assessment OF Learning = Summative.", "hi": "सीखने के लिए मूल्यांकन = रचनात्मक। सीखने का मूल्यांकन = योगात्मक।" }
+  },
+  {
+    "id": "mn8", "highFreq": true,
+    "phrase": { "en": "5+3+3+4 = NEP Structure", "hi": "5+3+3+4 = NEP संरचना" },
+    "for": { "en": "NEP 2020 School Structure", "hi": "NEP 2020 विद्यालय संरचना" },
+    "expansion": { "en": "5 = Foundation (Age 3–8, Pre-primary + Grades 1–2)\n3 = Preparatory (Age 8–11, Grades 3–5)\n3 = Middle (Age 11–14, Grades 6–8)\n4 = Secondary (Age 14–18, Grades 9–12)", "hi": "5 = बुनियादी (आयु 3-8, प्री-प्राइमरी + कक्षा 1-2)\n3 = प्रारंभिक (आयु 8-11, कक्षा 3-5)\n3 = मध्य (आयु 11-14, कक्षा 6-8)\n4 = माध्यमिक (आयु 14-18, कक्षा 9-12)" },
+    "tip": { "en": "NEP replaces the old 10+2 system. Remember: it starts from age 3 (pre-primary is now formal).", "hi": "NEP ने पुरानी 10+2 प्रणाली को बदला। याद रखें: यह 3 साल से शुरू होती है (प्री-प्राइमरी अब औपचारिक है)।" }
+  }
+]
