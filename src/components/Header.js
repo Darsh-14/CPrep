@@ -8,8 +8,8 @@ export function renderHeader(container) {
         <button class="hamburger" onclick="document.getElementById('app-sidebar').classList.toggle('open'); document.getElementById('mobile-overlay').classList.toggle('active');">☰</button>
         <div class="logo">CPrep <span>| ${t('app_tagline')}</span></div>
       </div>
-      <div class="header-right" style="display:flex; align-items:center; gap: 1rem;">
-        <div id="countdown-timer" style="font-size: 0.8rem; font-weight: 600; color: var(--accent-primary); background: rgba(99,102,241,0.06); border: 1px solid rgba(99,102,241,0.15); padding: 4px 12px; border-radius: 20px; display: none; align-items: center; gap: 6px;">
+      <div class="header-right">
+        <div id="countdown-timer" class="header-countdown">
           ⏳ <span id="countdown-text">...</span>
         </div>
         <button class="lang-toggle" onclick="switchLanguage()" title="Switch Language">
@@ -44,7 +44,10 @@ export function renderHeader(container) {
       const mStr = lang === 'hi' ? 'मिनट' : 'mins';
       const sStr = lang === 'hi' ? 'सेकंड' : 'secs';
       
-      countdownEl.innerText = `${days} ${dStr} : ${hours} ${hStr} : ${minutes} ${mStr} : ${seconds} ${sStr}`;
+      const compact = window.matchMedia('(max-width: 520px)').matches;
+      countdownEl.innerText = compact
+        ? `${days}d ${hours}h`
+        : `${days} ${dStr} : ${hours} ${hStr} : ${minutes} ${mStr} : ${seconds} ${sStr}`;
     } else {
       timerContainer.style.display = 'none';
       clearInterval(window.headerInterval);

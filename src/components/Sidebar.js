@@ -48,3 +48,28 @@ export function renderSidebar(container) {
     </div>
   `;
 }
+
+export function renderMobileNav(container) {
+  container.innerHTML = `
+    <a class="bottom-nav-item" data-route="/dashboard" onclick="navigateTo('/dashboard')" aria-label="${t('nav.dashboard')}">
+      <span class="bottom-nav-icon">ðŸ“Š</span>
+      <span>Home</span>
+    </a>
+    <a class="bottom-nav-item" data-route="/mock-test" onclick="navigateTo('/mock-test')" aria-label="${t('nav.mock_test')}">
+      <span class="bottom-nav-icon">ðŸ“</span>
+      <span>Test</span>
+    </a>
+    <a class="bottom-nav-item" data-route="/summaries" onclick="navigateTo('/summaries')" aria-label="${t('nav.summaries')}">
+      <span class="bottom-nav-icon">ðŸ“–</span>
+      <span>Notes</span>
+    </a>
+    <a class="bottom-nav-item" data-route="/books" onclick="navigateTo('/books')" aria-label="${t('nav.books')}">
+      <span class="bottom-nav-icon">ðŸ“š</span>
+      <span>Books</span>
+    </a>
+    <a class="bottom-nav-item" data-route="/pyq" onclick="navigateTo('/pyq')" aria-label="${t('nav.pyq')}">
+      <span class="bottom-nav-icon">ðŸ“</span>
+      <span>PYQ</span>
+    </a>
+  `;
+}

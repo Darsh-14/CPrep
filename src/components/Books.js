@@ -1,5 +1,6 @@
 import { t, tBilingual, getLang } from '../utils/i18n.js';
 import booksData from '../data/books.json';
+import { renderPdfModal, setupPdfViewer } from '../utils/pdfViewer.js';
 
 export function renderBooks(container) {
   const title = getLang() === 'hi' ? 'पुस्तकें और संसाधन' : 'Books & Resources';
@@ -41,35 +42,8 @@ export function renderBooks(container) {
       </div>
     `).join('')}
 
-    <!-- PDF Viewer Modal -->
-    <div id="pdf-modal" class="modal-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:9999;flex-direction:column;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem;background:var(--bg-secondary);border-bottom:1px solid var(--border-primary);">
-        <h3 id="pdf-modal-title" style="margin:0;font-size:var(--text-base);color:var(--text-primary);">Document</h3>
-        <button id="close-pdf-modal" class="btn btn-danger" style="padding:0.25rem 0.75rem;">Close ✖</button>
-      </div>
-      <div style="flex:1;background:#fff;width:100%;">
-        <iframe id="pdf-iframe" src="" style="width:100%;height:100%;border:none;"></iframe>
-      </div>
-    </div>
+    ${renderPdfModal()}
   `;
 
-  const modal = document.getElementById('pdf-modal');
-  const iframe = document.getElementById('pdf-iframe');
-  const modalTitle = document.getElementById('pdf-modal-title');
-  const closeBtn = document.getElementById('close-pdf-modal');
-
-  container.querySelectorAll('.open-pdf-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const url = btn.getAttribute('data-url');
-      const title = btn.getAttribute('data-title');
-      modalTitle.textContent = title;
-      iframe.src = url;
-      modal.style.display = 'flex';
-    });
-  });
-
-  closeBtn.addEventListener('click', () => {
-    modal.style.display = 'none';
-    iframe.src = '';
-  });
+  setupPdfViewer(container);
 }

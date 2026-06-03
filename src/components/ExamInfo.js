@@ -67,7 +67,7 @@ export function renderExamInfo(container) {
 
     <div class="card animate-fade-up stagger-5">
       <h2 style="font-size:var(--text-xl);margin-bottom:1rem;">📚 ${t('exam_info.syllabus')}</h2>
-      <div style="display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));">
+      <div style="display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));">
         <div style="padding:1rem;background:var(--bg-glass);border-radius:var(--radius-md);border:1px solid var(--border-primary);">
           <h3 style="font-size:var(--text-base);color:var(--color-cdp);margin-bottom:0.5rem;">CDP (30 Questions)</h3>
           <ul style="font-size:var(--text-xs);color:var(--text-secondary);list-style:disc;padding-left:1rem;line-height:1.8;">

@@ -1,5 +1,6 @@
 import { t, tBilingual } from '../utils/i18n.js';
 import summariesData from '../data/summaries.json';
+import { renderPdfModal, setupPdfViewer } from '../utils/pdfViewer.js';
 
 export function renderSummaries(container) {
   const cdp = summariesData.filter(s => s.section === 'cdp');
@@ -10,13 +11,13 @@ export function renderSummaries(container) {
     <style>
       .study-cards-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
         gap: 1.5rem;
         margin-top: 1rem;
       }
       .study-card {
         background: var(--surface-light);
-        border: 1px solid var(--border-color);
+        border: 1px solid var(--border-primary);
         border-radius: 12px;
         padding: 1.5rem;
         cursor: pointer;
@@ -54,7 +55,7 @@ export function renderSummaries(container) {
       .study-card-title {
         font-size: 1.1rem;
         font-weight: 600;
-        color: var(--text-color);
+        color: var(--text-primary);
         z-index: 1;
         line-height: 1.4;
       }
@@ -87,8 +88,8 @@ export function renderSummaries(container) {
         pointer-events: all;
       }
       .note-modal {
-        background: var(--bg-color);
-        border: 1px solid var(--border-color);
+        background: var(--bg-card);
+        border: 1px solid var(--border-primary);
         border-radius: 16px;
         width: 90%;
         max-width: 800px;
@@ -104,7 +105,7 @@ export function renderSummaries(container) {
       }
       .note-modal-header {
         padding: 1.5rem 2rem;
-        border-bottom: 1px solid var(--border-color);
+        border-bottom: 1px solid var(--border-primary);
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -113,12 +114,12 @@ export function renderSummaries(container) {
         font-size: 1.3rem;
         font-weight: 700;
         margin: 0;
-        color: var(--text-color);
+        color: var(--text-primary);
       }
       .note-modal-close {
         background: var(--surface-light);
         border: none;
-        color: var(--text-light);
+        color: var(--text-secondary);
         width: 36px;
         height: 36px;
         border-radius: 50%;
@@ -129,13 +130,13 @@ export function renderSummaries(container) {
         transition: all 0.2s;
       }
       .note-modal-close:hover {
-        background: var(--border-color);
-        color: var(--text-color);
+        background: var(--bg-glass-hover);
+        color: var(--text-primary);
       }
       .note-modal-body {
         padding: 2rem;
         overflow-y: auto;
-        color: var(--text-color);
+        color: var(--text-primary);
         font-size: 1.05rem;
         line-height: 1.7;
       }
@@ -147,12 +148,57 @@ export function renderSummaries(container) {
         margin-bottom: 0.5rem;
       }
       .note-modal-body strong {
-        color: var(--primary-color);
+        color: var(--accent-primary);
       }
       .note-modal-body em {
-        color: var(--accent-color);
+        color: var(--accent-primary);
         font-style: normal;
         font-weight: 600;
+      }
+      .chapter-picker {
+        display: grid;
+        gap: 0.75rem;
+      }
+      .chapter-picker-intro {
+        color: var(--text-secondary);
+        margin-bottom: 1rem;
+      }
+      .chapter-option {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        width: 100%;
+        padding: 0.85rem 1rem;
+        background: var(--bg-primary);
+        border: 1px solid var(--border-primary);
+        border-radius: var(--radius-md);
+        color: var(--text-primary);
+        text-align: left;
+        transition: all var(--transition-fast);
+      }
+      .chapter-option:hover {
+        border-color: var(--border-active);
+        background: rgba(99,102,241,0.04);
+      }
+      .chapter-number {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: var(--radius-sm);
+        background: rgba(99,102,241,0.1);
+        color: var(--accent-primary);
+        font-weight: 800;
+        flex-shrink: 0;
+      }
+      .chapter-title {
+        min-width: 0;
+        font-weight: 700;
+        line-height: 1.35;
+      }
+      .chapter-back {
+        margin-bottom: 1rem;
       }
     </style>
 
@@ -203,16 +249,7 @@ export function renderSummaries(container) {
       </div>
     </div>
 
-    <!-- PDF Viewer Modal -->
-    <div id="pdf-modal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);backdrop-filter:blur(5px);z-index:10000;flex-direction:column;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem;background:var(--bg-secondary);border-bottom:1px solid var(--border-primary);width:100%;">
-        <h3 id="pdf-modal-title" style="margin:0;font-size:1.2rem;font-weight:700;color:var(--text-primary);">Document</h3>
-        <button id="close-pdf-modal" class="btn" style="padding:0.5rem 1rem;background:var(--surface-light);color:var(--text-primary);border:1px solid var(--border-color);border-radius:8px;font-weight:600;display:flex;align-items:center;gap:0.5rem;transition:all 0.2s;">⬅ Go Back</button>
-      </div>
-      <div style="flex:1;background:#e5e7eb;width:100%;display:flex;justify-content:center;padding:1rem;">
-        <iframe id="pdf-iframe" src="" style="width:100%;max-width:1000px;height:100%;border:none;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.5);background:#fff;"></iframe>
-      </div>
-    </div>
+    ${renderPdfModal()}
   `;
 
   // Setup Modal Interactions
@@ -221,16 +258,39 @@ export function renderSummaries(container) {
   const modalTitle = container.querySelector('#noteModalTitle');
   const modalBody = container.querySelector('#noteModalBody');
 
-  const pdfModal = container.querySelector('#pdf-modal');
-  const pdfIframe = container.querySelector('#pdf-iframe');
-  const pdfModalTitle = container.querySelector('#pdf-modal-title');
-  const pdfCloseBtn = container.querySelector('#close-pdf-modal');
+  let activeModal = null; // 'note' | 'pdf' | null
+  const pdfViewer = setupPdfViewer(container, {
+    onClose: () => {
+      if (activeModal === 'pdf') {
+        activeModal = 'note';
+        window.history.back();
+      }
+    }
+  });
 
 
-  const openModal = (note) => {
+  const attachPdfButtons = () => {
+    modalBody.querySelectorAll('.open-pdf-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const url = btn.getAttribute('data-url');
+        const title = btn.getAttribute('data-title');
+        activeModal = 'pdf';
+        window.history.pushState({ modal: 'pdf' }, '');
+        pdfViewer.openPdf(url, title);
+      });
+    });
+  };
+
+  const renderNoteContent = (note, parentNote = null) => {
     modalTitle.innerHTML = tBilingual(note.title);
-    
+
     let contentHtml = tBilingual(note.content);
+    if (parentNote) {
+      contentHtml = `
+        <button class="btn btn-secondary btn-sm chapter-back" id="back-to-chapters">← Chapters</button>
+        ${contentHtml}
+      `;
+    }
     
     // Inject PDF Notes Buttons if they exist
     if (note.pdfNotes && note.pdfNotes.length > 0) {
@@ -243,8 +303,8 @@ export function renderSummaries(container) {
       }).join('');
       
       contentHtml = `
-        <div style="margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border-color);">
-          <h4 style="margin-top:0;margin-bottom:0.75rem;font-size:1rem;color:var(--text-light);">Attached PDF Notes</h4>
+        <div style="margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border-primary);">
+          <h4 style="margin-top:0;margin-bottom:0.75rem;font-size:1rem;color:var(--text-secondary);">Attached PDF Notes</h4>
           ${buttonsHtml}
         </div>
         ${contentHtml}
@@ -252,32 +312,54 @@ export function renderSummaries(container) {
     }
     
     modalBody.innerHTML = contentHtml;
-    
-    // Attach event listeners to new PDF buttons
-    modalBody.querySelectorAll('.open-pdf-btn').forEach(btn => {
+
+    if (parentNote) {
+      modalBody.querySelector('#back-to-chapters').addEventListener('click', () => {
+        renderChapterPicker(parentNote);
+      });
+    }
+
+    attachPdfButtons();
+  };
+
+  const renderChapterPicker = (note) => {
+    modalTitle.innerHTML = tBilingual(note.title);
+    modalBody.innerHTML = `
+      <div class="chapter-picker-intro">${tBilingual(note.content)}</div>
+      <div class="chapter-picker">
+        ${note.chapters.map((chapter, index) => `
+          <button class="chapter-option" data-chapter-id="${chapter.id}">
+            <span class="chapter-number">${index + 1}</span>
+            <span class="chapter-title">${tBilingual(chapter.title)}</span>
+          </button>
+        `).join('')}
+      </div>
+    `;
+    modalBody.querySelectorAll('.chapter-option').forEach(btn => {
       btn.addEventListener('click', () => {
-        const url = btn.getAttribute('data-url');
-        const title = btn.getAttribute('data-title');
-        pdfModalTitle.textContent = title;
-        pdfIframe.src = url;
-        activeModal = 'pdf';
-        window.history.pushState({ modal: 'pdf' }, '');
-        pdfModal.style.display = 'flex';
+        const chapter = note.chapters.find(item => item.id === btn.dataset.chapterId);
+        if (chapter) renderNoteContent(chapter, note);
       });
     });
+  };
+
+  const openModal = (note) => {
+    if (note.chapters && note.chapters.length > 0) {
+      renderChapterPicker(note);
+    } else {
+      renderNoteContent(note);
+    }
 
     activeModal = 'note';
     window.history.pushState({ modal: 'note' }, '');
     modalOverlay.classList.add('active');
   };
 
-  let activeModal = null; // 'note' | 'pdf' | null
 
   const closePdfModal = (fromPopState = false) => {
     if (activeModal !== 'pdf') return;
     activeModal = 'note';
-    pdfModal.style.display = 'none';
-    setTimeout(() => { pdfIframe.src = 'about:blank'; }, 50);
+    pdfViewer.closePdf();
     if (!fromPopState) window.history.back();
   };
 
@@ -288,10 +370,6 @@ export function renderSummaries(container) {
     if (!fromPopState) window.history.back();
   };
 
-  pdfCloseBtn.addEventListener('click', () => closePdfModal(false));
-  pdfModal.addEventListener('click', (e) => {
-    if (e.target === pdfModal) closePdfModal(false);
-  });
 
   modalClose.addEventListener('click', () => closeNoteModal(false));
   modalOverlay.addEventListener('click', (e) => {

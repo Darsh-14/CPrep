@@ -1,7 +1,7 @@
 import { onRoute, navigate } from './utils/router.js';
 import { getLang, setLang, t } from './utils/i18n.js';
 import { renderHeader } from './components/Header.js';
-import { renderSidebar } from './components/Sidebar.js';
+import { renderMobileNav, renderSidebar } from './components/Sidebar.js';
 import { renderDashboard } from './components/Dashboard.js';
 import { renderMockTest } from './components/MockTest.js';
 import { renderSummaries } from './components/Summaries.js';
@@ -17,6 +17,7 @@ function initApp() {
   document.body.setAttribute('data-lang', getLang());
   renderHeader(document.getElementById('app-header'));
   renderSidebar(document.getElementById('app-sidebar'));
+  renderMobileNav(document.getElementById('mobile-bottom-nav'));
 
   const overlay = document.createElement('div');
   overlay.className = 'mobile-overlay';
@@ -70,7 +71,7 @@ function initApp() {
 }
 
 function updateActiveNav(hash) {
-  document.querySelectorAll('.nav-item').forEach(item => {
+  document.querySelectorAll('.nav-item, .bottom-nav-item').forEach(item => {
     item.classList.toggle('active', item.dataset.route === hash);
   });
 }
@@ -79,6 +80,7 @@ export function refreshApp() {
   if (currentCleanup) { currentCleanup(); currentCleanup = null; }
   renderHeader(document.getElementById('app-header'));
   renderSidebar(document.getElementById('app-sidebar'));
+  renderMobileNav(document.getElementById('mobile-bottom-nav'));
   const hash = window.location.hash.slice(1) || '/dashboard';
   const main = document.getElementById('app-main');
   main.innerHTML = '';

@@ -25,5 +25,9 @@ export function t(key) {
 export function tBilingual(obj) {
   if (!obj) return '';
   if (typeof obj === 'string') return obj;
-  return obj[currentLang] || obj.en || '';
+  const localized = obj[currentLang];
+  if (typeof localized === 'string' && !localized.includes('???')) {
+    return localized;
+  }
+  return obj.en || localized || '';
 }

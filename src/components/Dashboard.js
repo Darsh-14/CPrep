@@ -33,15 +33,28 @@ export function renderDashboard(container) {
       <p class="page-subtitle">${t('dashboard.subtitle')}</p>
     </div>
 
-    <div class="widget animate-fade-down" style="margin-bottom: 2rem; background: linear-gradient(135deg, #7c7ff2 0%, #9b8afb 100%); color: white; border: none; box-shadow: 0 4px 14px rgba(124,127,242,0.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.5rem 2rem;">
-      <div style="flex: 1 1 300px;">
+    <div class="widget target-widget animate-fade-down">
+      <div class="target-main">
         <div style="font-size: var(--text-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; opacity: 0.9; margin-bottom: 0.5rem;">🎯 CTET Paper 2 Target</div>
-        <div id="dashboard-countdown" style="font-size: clamp(1.2rem, 3vw, 2rem); font-weight: 800; font-variant-numeric: tabular-nums; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+        <div id="dashboard-countdown" class="dashboard-countdown">
           ...
         </div>
       </div>
-      <div style="flex: 1 1 250px; border-left: 2px solid rgba(255,255,255,0.25); padding-left: 1.5rem; font-style: italic; opacity: 0.95; line-height: 1.5; font-size: 0.95rem;">
+      <div class="target-quote">
         "${todaysQuote[lang]}"
+      </div>
+    </div>
+
+    <div class="study-plan-panel animate-fade-up">
+      <div class="study-plan-copy">
+        <span class="study-plan-eyebrow">Today</span>
+        <h2>Start where it matters</h2>
+        <p>Take a timed section, revise notes, or solve previous papers in one tap.</p>
+      </div>
+      <div class="study-plan-actions">
+        <button class="btn btn-primary" onclick="navigateTo('/mock-test')">Start Test</button>
+        <button class="btn btn-secondary" onclick="navigateTo('/summaries')">Revise Notes</button>
+        <button class="btn btn-secondary" onclick="navigateTo('/pyq')">Practice PYQ</button>
       </div>
     </div>
 
@@ -78,7 +91,7 @@ export function renderDashboard(container) {
 
     <div class="section-divider"></div>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem;">
+    <div class="dashboard-widgets">
       <div class="widget animate-fade-up stagger-3">
         <div class="widget-title">🎯 ${t('dashboard.qualifying_tracker')}</div>
         <div style="margin-bottom:1rem;">
@@ -164,10 +177,13 @@ export function renderDashboard(container) {
       
       if (dashTimerEl) {
         dashTimerEl.innerHTML = `
-          <span>${days} <span style="font-size:0.5em;opacity:0.8;">${dStr}</span></span> <span style="opacity:0.5;">:</span>
-          <span>${hours} <span style="font-size:0.5em;opacity:0.8;">${hStr}</span></span> <span style="opacity:0.5;">:</span>
-          <span>${minutes} <span style="font-size:0.5em;opacity:0.8;">${mStr}</span></span> <span style="opacity:0.5;">:</span>
-          <span>${seconds} <span style="font-size:0.5em;opacity:0.8;">${sStr}</span></span>
+          <span class="countdown-unit">${days} <span>${dStr}</span></span>
+          <span class="countdown-separator">:</span>
+          <span class="countdown-unit">${hours} <span>${hStr}</span></span>
+          <span class="countdown-separator">:</span>
+          <span class="countdown-unit">${minutes} <span>${mStr}</span></span>
+          <span class="countdown-separator">:</span>
+          <span class="countdown-unit">${seconds} <span>${sStr}</span></span>
         `;
       }
     } else {
