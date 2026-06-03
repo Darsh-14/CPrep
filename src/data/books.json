@@ -1,0 +1,54 @@
+[
+  {
+    "category": { "en": "NCERT — History (Hindi Medium)", "hi": "NCERT — इतिहास (हिंदी माध्यम)" },
+    "icon": "🏛️",
+    "color": "#f59e0b",
+    "books": [
+      { "title": { "en": "Hamare Ateet – I (Class 6)", "hi": "हमारे अतीत – I (कक्षा 6)" }, "url": "/pdf/history6_hi.pdf" },
+      { "title": { "en": "Hamare Ateet – II (Class 7)", "hi": "हमारे अतीत – II (कक्षा 7)" }, "url": "/pdf/history7_hi.pdf" },
+      { "title": { "en": "Hamare Ateet – III (Class 8)", "hi": "हमारे अतीत – III (कक्षा 8)" }, "url": "/pdf/history8_hi.pdf" }
+    ]
+  },
+  {
+    "category": { "en": "NCERT — Geography (Hindi Medium)", "hi": "NCERT — भूगोल (हिंदी माध्यम)" },
+    "icon": "🌍",
+    "color": "#10b981",
+    "books": [
+      { "title": { "en": "Prithvi: Hamara Avas (Class 6)", "hi": "पृथ्वी: हमारा आवास (कक्षा 6)" }, "url": "/pdf/geo6_hi.pdf" },
+      { "title": { "en": "Hamara Paryavaran (Class 7)", "hi": "हमारा पर्यावरण (कक्षा 7)" }, "url": "/pdf/geo7_hi.pdf" },
+      { "title": { "en": "Sansadhan Evam Vikas (Class 8)", "hi": "संसाधन एवं विकास (कक्षा 8)" }, "url": "/pdf/geo8_hi.pdf" }
+    ]
+  },
+  {
+    "category": { "en": "NCERT — Social & Political Life (Hindi Medium)", "hi": "NCERT — सामाजिक एवं राजनीतिक जीवन (हिंदी माध्यम)" },
+    "icon": "🗳️",
+    "color": "#8b5cf6",
+    "books": [
+      { "title": { "en": "Samajik Evam Rajnitik Jeevan – I (Class 6)", "hi": "सामाजिक एवं राजनीतिक जीवन – I (कक्षा 6)" }, "url": "/pdf/polity6_hi.pdf" },
+      { "title": { "en": "Samajik Evam Rajnitik Jeevan – II (Class 7)", "hi": "सामाजिक एवं राजनीतिक जीवन – II (कक्षा 7)" }, "url": "/pdf/polity7_hi.pdf" },
+      { "title": { "en": "Samajik Evam Rajnitik Jeevan – III (Class 8)", "hi": "सामाजिक एवं राजनीतिक जीवन – III (कक्षा 8)" }, "url": "/pdf/polity8_hi.pdf" }
+    ]
+  },
+  {
+    "category": { "en": "CTET Study Guides (Hindi Medium)", "hi": "CTET अध्ययन गाइड (हिंदी माध्यम)" },
+    "icon": "📘",
+    "color": "#6366f1",
+    "books": [
+      { "title": { "en": "Arihant — CTET Paper II Samajik Adhyayan", "hi": "अरिहंत — CTET पेपर II सामाजिक अध्ययन" }, "url": "/books/arihant_sst_hi.html" },
+      { "title": { "en": "Disha — CTET Paper II Samajik Adhyayan Guide", "hi": "दिशा — CTET पेपर II सामाजिक अध्ययन गाइड" }, "url": "/books/disha_sst_hi.html" },
+      { "title": { "en": "Arihant — Bal Vikas Evam Shikshashastra", "hi": "अरिहंत — बाल विकास एवं शिक्षाशास्त्र" }, "url": "/books/arihant_cdp_hi.html" },
+      { "title": { "en": "Kiran — CTET Previous Year Papers (Hindi)", "hi": "किरण — CTET पिछले वर्षों के प्रश्न पत्र (हिंदी)" }, "url": "/books/kiran_pyq_hi.html" }
+    ]
+  },
+  {
+    "category": { "en": "Languages & Pedagogy", "hi": "भाषा और शिक्षाशास्त्र" },
+    "icon": "🗣️",
+    "color": "#3b82f6",
+    "books": [
+      { "title": { "en": "Hindi Bhasha Shikshashastra", "hi": "हिंदी भाषा शिक्षाशास्त्र" }, "url": "/books/hindi_pedagogy.html" },
+      { "title": { "en": "Hindi Vyakaran", "hi": "हिंदी व्याकरण" }, "url": "/books/hindi_vyakaran.html" },
+      { "title": { "en": "Sanskrit Bhasha Shikshashastra", "hi": "संस्कृत भाषा शिक्षाशास्त्र" }, "url": "/books/sanskrit_pedagogy.html" },
+      { "title": { "en": "Sanskrit Vyakaran", "hi": "संस्कृत व्याकरण" }, "url": "/books/sanskrit_vyakaran.html" }
+    ]
+  }
+]
