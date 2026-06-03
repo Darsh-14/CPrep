@@ -1,0 +1,4442 @@
+[
+  {
+    "id": "SST001",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST002",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST003",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Tropic of Cancer passes through how many Indian states?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST004",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Fundamental Rights in the Indian Constitution are guaranteed under:",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की गारंटी किसके तहत दी गई है:"
+    },
+    "options": [
+      {
+        "en": "Part II",
+        "hi": "भाग II"
+      },
+      {
+        "en": "Part III",
+        "hi": "भाग III"
+      },
+      {
+        "en": "Part IV",
+        "hi": "भाग IV"
+      },
+      {
+        "en": "Part V",
+        "hi": "भाग V"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fundamental Rights are enshrined in Part III (Articles 12–35) of the Indian Constitution. Part IV contains Directive Principles of State Policy.",
+      "hi": "मौलिक अधिकार भारतीय संविधान के भाग III (अनुच्छेद 12-35) में निहित हैं। भाग IV में राज्य नीति के निदेशक सिद्धांत हैं।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST005",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST006",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST007",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST008",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Himalayan rivers are called perennial because:",
+      "hi": "हिमालयी नदियों को बारहमासी कहा जाता है क्योंकि:"
+    },
+    "options": [
+      {
+        "en": "They only flow during monsoons",
+        "hi": "वे केवल मानसून के दौरान बहती हैं"
+      },
+      {
+        "en": "They are fed by both glaciers and rainfall",
+        "hi": "वे हिमनद और वर्षा दोनों से पोषित होती हैं"
+      },
+      {
+        "en": "They originate from the Western Ghats",
+        "hi": "वे पश्चिमी घाट से निकलती हैं"
+      },
+      {
+        "en": "They flow into the Bay of Bengal only",
+        "hi": "वे केवल बंगाल की खाड़ी में बहती हैं"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Himalayan rivers are perennial because they receive water from glacier melt during summer and rainfall during monsoons, ensuring year-round flow.",
+      "hi": "हिमालयी नदियाँ बारहमासी हैं क्योंकि उन्हें गर्मियों में हिमनद पिघलने से और मानसून के दौरान वर्षा से पानी मिलता है, जो साल भर प्रवाह सुनिश्चित करता है।"
+    },
+    "tags": [
+      "rivers",
+      "drainage"
+    ]
+  },
+  {
+    "id": "SST009",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST010",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST011",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which article of the Indian Constitution abolishes untouchability?",
+      "hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता को समाप्त करता है?"
+    },
+    "options": [
+      {
+        "en": "Article 14",
+        "hi": "अनुच्छेद 14"
+      },
+      {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      },
+      {
+        "en": "Article 21",
+        "hi": "अनुच्छेद 21"
+      },
+      {
+        "en": "Article 32",
+        "hi": "अनुच्छेद 32"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form. It is a Fundamental Right under Part III.",
+      "hi": "भारतीय संविधान का अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और इसके किसी भी रूप में आचरण को प्रतिबंधित करता है। यह भाग III के तहत एक मौलिक अधिकार है।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST012",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST013",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST014",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "hard",
+    "question": {
+      "en": "The Permanent Settlement was introduced in Bengal by:",
+      "hi": "बंगाल में स्थायी बंदोबस्त किसके द्वारा लागू किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Ripon",
+        "hi": "लॉर्ड रिपन"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Cornwallis introduced the Permanent Settlement in 1793, fixing the land revenue that zamindars had to pay to the British government.",
+      "hi": "लॉर्ड कॉर्नवालिस ने 1793 में स्थायी बंदोबस्त लागू किया, जिसमें ज़मींदारों को ब्रिटिश सरकार को भूमि राजस्व की निश्चित राशि देनी होती थी।"
+    },
+    "tags": [
+      "modern-india",
+      "land-revenue"
+    ]
+  },
+  {
+    "id": "SST015",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which type of farming is practiced mainly for self-consumption?",
+      "hi": "मुख्य रूप से आत्म-उपभोग के लिए किस प्रकार की कृषि का अभ्यास किया जाता है?"
+    },
+    "options": [
+      {
+        "en": "Commercial farming",
+        "hi": "व्यावसायिक कृषि"
+      },
+      {
+        "en": "Subsistence farming",
+        "hi": "निर्वाह कृषि"
+      },
+      {
+        "en": "Plantation farming",
+        "hi": "बागान कृषि"
+      },
+      {
+        "en": "Mixed farming",
+        "hi": "मिश्रित कृषि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subsistence farming is practiced to meet the food needs of the farmer's family with little or no surplus for sale in the market.",
+      "hi": "निर्वाह कृषि किसान के परिवार की खाद्य आवश्यकताओं को पूरा करने के लिए की जाती है, जिसमें बाज़ार में बिक्री के लिए बहुत कम या कोई अधिशेष नहीं होता।"
+    },
+    "tags": [
+      "agriculture",
+      "farming-types"
+    ]
+  },
+  {
+    "id": "SST016",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST017",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST018",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Quit India Movement was launched in which year?",
+      "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया?"
+    },
+    "options": [
+      {
+        "en": "1940",
+        "hi": "1940"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1944",
+        "hi": "1944"
+      },
+      {
+        "en": "1946",
+        "hi": "1946"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Quit India Movement was launched by Mahatma Gandhi on August 8, 1942 with the slogan 'Do or Die' demanding an end to British rule in India.",
+      "hi": "भारत छोड़ो आंदोलन 8 अगस्त 1942 को महात्मा गांधी द्वारा 'करो या मरो' के नारे के साथ शुरू किया गया, जिसमें भारत में ब्रिटिश शासन को समाप्त करने की मांग की गई।"
+    },
+    "tags": [
+      "national-movement",
+      "quit-india"
+    ]
+  },
+  {
+    "id": "SST019",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Western Ghats are also known as:",
+      "hi": "पश्चिमी घाट को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Sahyadri",
+        "hi": "सह्याद्रि"
+      },
+      {
+        "en": "Vindhya",
+        "hi": "विंध्य"
+      },
+      {
+        "en": "Aravalli",
+        "hi": "अरावली"
+      },
+      {
+        "en": "Karakoram",
+        "hi": "काराकोरम"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The Western Ghats are also known as Sahyadri. They are a UNESCO World Heritage Site and one of the world's eight 'hottest hotspots' of biological diversity.",
+      "hi": "पश्चिमी घाट को सह्याद्रि के नाम से भी जाना जाता है। ये यूनेस्को विश्व धरोहर स्थल हैं और जैविक विविधता के विश्व के आठ 'सबसे गर्म हॉटस्पॉट' में से एक हैं।"
+    },
+    "tags": [
+      "physical-geography",
+      "mountains"
+    ]
+  },
+  {
+    "id": "SST020",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006465483",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Quit India Movement was launched in which year?",
+      "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया?"
+    },
+    "options": [
+      {
+        "en": "1940",
+        "hi": "1940"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1944",
+        "hi": "1944"
+      },
+      {
+        "en": "1946",
+        "hi": "1946"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Quit India Movement was launched by Mahatma Gandhi on August 8, 1942 with the slogan 'Do or Die' demanding an end to British rule in India.",
+      "hi": "भारत छोड़ो आंदोलन 8 अगस्त 1942 को महात्मा गांधी द्वारा 'करो या मरो' के नारे के साथ शुरू किया गया, जिसमें भारत में ब्रिटिश शासन को समाप्त करने की मांग की गई।"
+    },
+    "tags": [
+      "national-movement",
+      "quit-india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467871",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467403",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Quit India Movement was launched in which year?",
+      "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया?"
+    },
+    "options": [
+      {
+        "en": "1940",
+        "hi": "1940"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1944",
+        "hi": "1944"
+      },
+      {
+        "en": "1946",
+        "hi": "1946"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Quit India Movement was launched by Mahatma Gandhi on August 8, 1942 with the slogan 'Do or Die' demanding an end to British rule in India.",
+      "hi": "भारत छोड़ो आंदोलन 8 अगस्त 1942 को महात्मा गांधी द्वारा 'करो या मरो' के नारे के साथ शुरू किया गया, जिसमें भारत में ब्रिटिश शासन को समाप्त करने की मांग की गई।"
+    },
+    "tags": [
+      "national-movement",
+      "quit-india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467446",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467290",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467522",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467331",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467712",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467343",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467544",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006467454",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468410",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468296",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468699",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468744",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468189",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468959",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900646839",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Maurya Empire was founded by:",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की:"
+    },
+    "options": [
+      {
+        "en": "Ashoka",
+        "hi": "अशोक"
+      },
+      {
+        "en": "Chandragupta Maurya",
+        "hi": "चंद्रगुप्त मौर्य"
+      },
+      {
+        "en": "Bindusara",
+        "hi": "बिंदुसार"
+      },
+      {
+        "en": "Chanakya",
+        "hi": "चाणक्य"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the guidance of his mentor Chanakya (Kautilya).",
+      "hi": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व में अपने गुरु चाणक्य (कौटिल्य) के मार्गदर्शन में मौर्य साम्राज्य की स्थापना की।"
+    },
+    "tags": [
+      "ancient-india",
+      "empires"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900646888",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468491",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The 'Doctrine of Lapse' was introduced by:",
+      "hi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसके द्वारा प्रस्तुत किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Curzon",
+        "hi": "लॉर्ड कर्ज़न"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Dalhousie introduced the Doctrine of Lapse, under which any princely state whose ruler died without a natural heir would be annexed by the British.",
+      "hi": "लॉर्ड डलहौज़ी ने व्यपगत के सिद्धांत की शुरुआत की, जिसके तहत किसी भी रियासत को ब्रिटिश द्वारा अधिग्रहित कर लिया जाता था यदि उसके शासक की बिना प्राकृतिक उत्तराधिकारी के मृत्यु हो जाती।"
+    },
+    "tags": [
+      "modern-india",
+      "british-rule"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006468725",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Indian National Congress was founded in the year:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1880",
+        "hi": "1880"
+      },
+      {
+        "en": "1885",
+        "hi": "1885"
+      },
+      {
+        "en": "1890",
+        "hi": "1890"
+      },
+      {
+        "en": "1895",
+        "hi": "1895"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Indian National Congress was founded in 1885 by A.O. Hume, with the first session held in Bombay under the presidency of W.C. Bonnerjee.",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई, जिसका पहला अधिवेशन बॉम्बे में डब्ल्यू.सी. बनर्जी की अध्यक्षता में हुआ।"
+    },
+    "tags": [
+      "modern-india",
+      "national-movement"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900646896",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Quit India Movement was launched in which year?",
+      "hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू किया गया?"
+    },
+    "options": [
+      {
+        "en": "1940",
+        "hi": "1940"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1944",
+        "hi": "1944"
+      },
+      {
+        "en": "1946",
+        "hi": "1946"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Quit India Movement was launched by Mahatma Gandhi on August 8, 1942 with the slogan 'Do or Die' demanding an end to British rule in India.",
+      "hi": "भारत छोड़ो आंदोलन 8 अगस्त 1942 को महात्मा गांधी द्वारा 'करो या मरो' के नारे के साथ शुरू किया गया, जिसमें भारत में ब्रिटिश शासन को समाप्त करने की मांग की गई।"
+    },
+    "tags": [
+      "national-movement",
+      "quit-india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469467",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Salt March (Dandi March) took place in the year:",
+      "hi": "नमक यात्रा (दांडी मार्च) किस वर्ष हुई:"
+    },
+    "options": [
+      {
+        "en": "1920",
+        "hi": "1920"
+      },
+      {
+        "en": "1930",
+        "hi": "1930"
+      },
+      {
+        "en": "1942",
+        "hi": "1942"
+      },
+      {
+        "en": "1935",
+        "hi": "1935"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Dandi March (Salt March) was led by Mahatma Gandhi in March–April 1930 as part of the Civil Disobedience Movement against the British salt tax.",
+      "hi": "दांडी मार्च (नमक यात्रा) मार्च-अप्रैल 1930 में ब्रिटिश नमक कर के खिलाफ सविनय अवज्ञा आंदोलन के हिस्से के रूप में महात्मा गांधी द्वारा नेतृत्व किया गया।"
+    },
+    "tags": [
+      "national-movement",
+      "gandhi"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469320",
+    "section": "social",
+    "topic": "history",
+    "difficulty": "hard",
+    "question": {
+      "en": "The Permanent Settlement was introduced in Bengal by:",
+      "hi": "बंगाल में स्थायी बंदोबस्त किसके द्वारा लागू किया गया:"
+    },
+    "options": [
+      {
+        "en": "Lord Dalhousie",
+        "hi": "लॉर्ड डलहौज़ी"
+      },
+      {
+        "en": "Lord Cornwallis",
+        "hi": "लॉर्ड कॉर्नवालिस"
+      },
+      {
+        "en": "Lord Wellesley",
+        "hi": "लॉर्ड वेलेज़ली"
+      },
+      {
+        "en": "Lord Ripon",
+        "hi": "लॉर्ड रिपन"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Lord Cornwallis introduced the Permanent Settlement in 1793, fixing the land revenue that zamindars had to pay to the British government.",
+      "hi": "लॉर्ड कॉर्नवालिस ने 1793 में स्थायी बंदोबस्त लागू किया, जिसमें ज़मींदारों को ब्रिटिश सरकार को भूमि राजस्व की निश्चित राशि देनी होती थी।"
+    },
+    "tags": [
+      "modern-india",
+      "land-revenue"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469156",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Himalayan rivers are called perennial because:",
+      "hi": "हिमालयी नदियों को बारहमासी कहा जाता है क्योंकि:"
+    },
+    "options": [
+      {
+        "en": "They only flow during monsoons",
+        "hi": "वे केवल मानसून के दौरान बहती हैं"
+      },
+      {
+        "en": "They are fed by both glaciers and rainfall",
+        "hi": "वे हिमनद और वर्षा दोनों से पोषित होती हैं"
+      },
+      {
+        "en": "They originate from the Western Ghats",
+        "hi": "वे पश्चिमी घाट से निकलती हैं"
+      },
+      {
+        "en": "They flow into the Bay of Bengal only",
+        "hi": "वे केवल बंगाल की खाड़ी में बहती हैं"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Himalayan rivers are perennial because they receive water from glacier melt during summer and rainfall during monsoons, ensuring year-round flow.",
+      "hi": "हिमालयी नदियाँ बारहमासी हैं क्योंकि उन्हें गर्मियों में हिमनद पिघलने से और मानसून के दौरान वर्षा से पानी मिलता है, जो साल भर प्रवाह सुनिश्चित करता है।"
+    },
+    "tags": [
+      "rivers",
+      "drainage"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469445",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469504",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006469414",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Western Ghats are also known as:",
+      "hi": "पश्चिमी घाट को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Sahyadri",
+        "hi": "सह्याद्रि"
+      },
+      {
+        "en": "Vindhya",
+        "hi": "विंध्य"
+      },
+      {
+        "en": "Aravalli",
+        "hi": "अरावली"
+      },
+      {
+        "en": "Karakoram",
+        "hi": "काराकोरम"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The Western Ghats are also known as Sahyadri. They are a UNESCO World Heritage Site and one of the world's eight 'hottest hotspots' of biological diversity.",
+      "hi": "पश्चिमी घाट को सह्याद्रि के नाम से भी जाना जाता है। ये यूनेस्को विश्व धरोहर स्थल हैं और जैविक विविधता के विश्व के आठ 'सबसे गर्म हॉटस्पॉट' में से एक हैं।"
+    },
+    "tags": [
+      "physical-geography",
+      "mountains"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470264",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which type of farming is practiced mainly for self-consumption?",
+      "hi": "मुख्य रूप से आत्म-उपभोग के लिए किस प्रकार की कृषि का अभ्यास किया जाता है?"
+    },
+    "options": [
+      {
+        "en": "Commercial farming",
+        "hi": "व्यावसायिक कृषि"
+      },
+      {
+        "en": "Subsistence farming",
+        "hi": "निर्वाह कृषि"
+      },
+      {
+        "en": "Plantation farming",
+        "hi": "बागान कृषि"
+      },
+      {
+        "en": "Mixed farming",
+        "hi": "मिश्रित कृषि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subsistence farming is practiced to meet the food needs of the farmer's family with little or no surplus for sale in the market.",
+      "hi": "निर्वाह कृषि किसान के परिवार की खाद्य आवश्यकताओं को पूरा करने के लिए की जाती है, जिसमें बाज़ार में बिक्री के लिए बहुत कम या कोई अधिशेष नहीं होता।"
+    },
+    "tags": [
+      "agriculture",
+      "farming-types"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470744",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470170",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470711",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which type of farming is practiced mainly for self-consumption?",
+      "hi": "मुख्य रूप से आत्म-उपभोग के लिए किस प्रकार की कृषि का अभ्यास किया जाता है?"
+    },
+    "options": [
+      {
+        "en": "Commercial farming",
+        "hi": "व्यावसायिक कृषि"
+      },
+      {
+        "en": "Subsistence farming",
+        "hi": "निर्वाह कृषि"
+      },
+      {
+        "en": "Plantation farming",
+        "hi": "बागान कृषि"
+      },
+      {
+        "en": "Mixed farming",
+        "hi": "मिश्रित कृषि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subsistence farming is practiced to meet the food needs of the farmer's family with little or no surplus for sale in the market.",
+      "hi": "निर्वाह कृषि किसान के परिवार की खाद्य आवश्यकताओं को पूरा करने के लिए की जाती है, जिसमें बाज़ार में बिक्री के लिए बहुत कम या कोई अधिशेष नहीं होता।"
+    },
+    "tags": [
+      "agriculture",
+      "farming-types"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647043",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Tropic of Cancer passes through how many Indian states?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470836",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647083",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Western Ghats are also known as:",
+      "hi": "पश्चिमी घाट को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Sahyadri",
+        "hi": "सह्याद्रि"
+      },
+      {
+        "en": "Vindhya",
+        "hi": "विंध्य"
+      },
+      {
+        "en": "Aravalli",
+        "hi": "अरावली"
+      },
+      {
+        "en": "Karakoram",
+        "hi": "काराकोरम"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The Western Ghats are also known as Sahyadri. They are a UNESCO World Heritage Site and one of the world's eight 'hottest hotspots' of biological diversity.",
+      "hi": "पश्चिमी घाट को सह्याद्रि के नाम से भी जाना जाता है। ये यूनेस्को विश्व धरोहर स्थल हैं और जैविक विविधता के विश्व के आठ 'सबसे गर्म हॉटस्पॉट' में से एक हैं।"
+    },
+    "tags": [
+      "physical-geography",
+      "mountains"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470782",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470367",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470845",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Tropic of Cancer passes through how many Indian states?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470883",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Tropic of Cancer passes through how many Indian states?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006470316",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647122",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Western Ghats are also known as:",
+      "hi": "पश्चिमी घाट को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Sahyadri",
+        "hi": "सह्याद्रि"
+      },
+      {
+        "en": "Vindhya",
+        "hi": "विंध्य"
+      },
+      {
+        "en": "Aravalli",
+        "hi": "अरावली"
+      },
+      {
+        "en": "Karakoram",
+        "hi": "काराकोरम"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The Western Ghats are also known as Sahyadri. They are a UNESCO World Heritage Site and one of the world's eight 'hottest hotspots' of biological diversity.",
+      "hi": "पश्चिमी घाट को सह्याद्रि के नाम से भी जाना जाता है। ये यूनेस्को विश्व धरोहर स्थल हैं और जैविक विविधता के विश्व के आठ 'सबसे गर्म हॉटस्पॉट' में से एक हैं।"
+    },
+    "tags": [
+      "physical-geography",
+      "mountains"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471447",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471319",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Tropic of Cancer passes through how many Indian states?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "hi": "6"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471253",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471200",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which type of farming is practiced mainly for self-consumption?",
+      "hi": "मुख्य रूप से आत्म-उपभोग के लिए किस प्रकार की कृषि का अभ्यास किया जाता है?"
+    },
+    "options": [
+      {
+        "en": "Commercial farming",
+        "hi": "व्यावसायिक कृषि"
+      },
+      {
+        "en": "Subsistence farming",
+        "hi": "निर्वाह कृषि"
+      },
+      {
+        "en": "Plantation farming",
+        "hi": "बागान कृषि"
+      },
+      {
+        "en": "Mixed farming",
+        "hi": "मिश्रित कृषि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Subsistence farming is practiced to meet the food needs of the farmer's family with little or no surplus for sale in the market.",
+      "hi": "निर्वाह कृषि किसान के परिवार की खाद्य आवश्यकताओं को पूरा करने के लिए की जाती है, जिसमें बाज़ार में बिक्री के लिए बहुत कम या कोई अधिशेष नहीं होता।"
+    },
+    "tags": [
+      "agriculture",
+      "farming-types"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471466",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471972",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "The largest state of India by area is:",
+      "hi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है:"
+    },
+    "options": [
+      {
+        "en": "Madhya Pradesh",
+        "hi": "मध्य प्रदेश"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Maharashtra",
+        "hi": "महाराष्ट्र"
+      },
+      {
+        "en": "Uttar Pradesh",
+        "hi": "उत्तर प्रदेश"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Rajasthan is the largest state of India by area, covering approximately 342,239 sq km.",
+      "hi": "राजस्थान क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य है, जो लगभग 342,239 वर्ग किमी में फैला है।"
+    },
+    "tags": [
+      "physical-geography",
+      "india"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471487",
+    "section": "social",
+    "topic": "geography",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which soil type is most suitable for cotton cultivation?",
+      "hi": "कपास की खेती के लिए कौन सी मिट्टी सबसे उपयुक्त है?"
+    },
+    "options": [
+      {
+        "en": "Alluvial soil",
+        "hi": "जलोढ़ मिट्टी"
+      },
+      {
+        "en": "Black soil (Regur)",
+        "hi": "काली मिट्टी (रेगुर)"
+      },
+      {
+        "en": "Laterite soil",
+        "hi": "लैटेराइट मिट्टी"
+      },
+      {
+        "en": "Red soil",
+        "hi": "लाल मिट्टी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Black soil (Regur) is ideal for cotton cultivation due to its high moisture-retaining capacity. It is found mainly in the Deccan Plateau region.",
+      "hi": "काली मिट्टी (रेगुर) कपास की खेती के लिए आदर्श है क्योंकि इसमें नमी धारण करने की उच्च क्षमता होती है। यह मुख्य रूप से दक्कन पठार क्षेत्र में पाई जाती है।"
+    },
+    "tags": [
+      "agriculture",
+      "soils"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471774",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471996",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which article of the Indian Constitution abolishes untouchability?",
+      "hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता को समाप्त करता है?"
+    },
+    "options": [
+      {
+        "en": "Article 14",
+        "hi": "अनुच्छेद 14"
+      },
+      {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      },
+      {
+        "en": "Article 21",
+        "hi": "अनुच्छेद 21"
+      },
+      {
+        "en": "Article 32",
+        "hi": "अनुच्छेद 32"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form. It is a Fundamental Right under Part III.",
+      "hi": "भारतीय संविधान का अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और इसके किसी भी रूप में आचरण को प्रतिबंधित करता है। यह भाग III के तहत एक मौलिक अधिकार है।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471992",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471489",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which article of the Indian Constitution abolishes untouchability?",
+      "hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता को समाप्त करता है?"
+    },
+    "options": [
+      {
+        "en": "Article 14",
+        "hi": "अनुच्छेद 14"
+      },
+      {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      },
+      {
+        "en": "Article 21",
+        "hi": "अनुच्छेद 21"
+      },
+      {
+        "en": "Article 32",
+        "hi": "अनुच्छेद 32"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form. It is a Fundamental Right under Part III.",
+      "hi": "भारतीय संविधान का अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और इसके किसी भी रूप में आचरण को प्रतिबंधित करता है। यह भाग III के तहत एक मौलिक अधिकार है।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471794",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006471787",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647244",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472590",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472578",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472459",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Fundamental Rights in the Indian Constitution are guaranteed under:",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की गारंटी किसके तहत दी गई है:"
+    },
+    "options": [
+      {
+        "en": "Part II",
+        "hi": "भाग II"
+      },
+      {
+        "en": "Part III",
+        "hi": "भाग III"
+      },
+      {
+        "en": "Part IV",
+        "hi": "भाग IV"
+      },
+      {
+        "en": "Part V",
+        "hi": "भाग V"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fundamental Rights are enshrined in Part III (Articles 12–35) of the Indian Constitution. Part IV contains Directive Principles of State Policy.",
+      "hi": "मौलिक अधिकार भारतीय संविधान के भाग III (अनुच्छेद 12-35) में निहित हैं। भाग IV में राज्य नीति के निदेशक सिद्धांत हैं।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472362",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which article of the Indian Constitution abolishes untouchability?",
+      "hi": "भारतीय संविधान का कौन सा अनुच्छेद अस्पृश्यता को समाप्त करता है?"
+    },
+    "options": [
+      {
+        "en": "Article 14",
+        "hi": "अनुच्छेद 14"
+      },
+      {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      },
+      {
+        "en": "Article 21",
+        "hi": "अनुच्छेद 21"
+      },
+      {
+        "en": "Article 32",
+        "hi": "अनुच्छेद 32"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form. It is a Fundamental Right under Part III.",
+      "hi": "भारतीय संविधान का अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और इसके किसी भी रूप में आचरण को प्रतिबंधित करता है। यह भाग III के तहत एक मौलिक अधिकार है।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472502",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472141",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472354",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472315",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472461",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472657",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472353",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472292",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472686",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who is known as the Father of the Indian Constitution?",
+      "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+    },
+    "options": [
+      {
+        "en": "Mahatma Gandhi",
+        "hi": "महात्मा गांधी"
+      },
+      {
+        "en": "Dr. B.R. Ambedkar",
+        "hi": "डॉ. बी.आर. अंबेडकर"
+      },
+      {
+        "en": "Jawaharlal Nehru",
+        "hi": "जवाहरलाल नेहरू"
+      },
+      {
+        "en": "Sardar Patel",
+        "hi": "सरदार पटेल"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. B.R. Ambedkar is known as the Father of the Indian Constitution. He was the Chairman of the Drafting Committee of the Constituent Assembly.",
+      "hi": "डॉ. बी.आर. अंबेडकर को भारतीय संविधान का जनक कहा जाता है। वे संविधान सभा की मसौदा समिति के अध्यक्ष थे।"
+    },
+    "tags": [
+      "constitution",
+      "drafting-committee"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472702",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Fundamental Rights in the Indian Constitution are guaranteed under:",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की गारंटी किसके तहत दी गई है:"
+    },
+    "options": [
+      {
+        "en": "Part II",
+        "hi": "भाग II"
+      },
+      {
+        "en": "Part III",
+        "hi": "भाग III"
+      },
+      {
+        "en": "Part IV",
+        "hi": "भाग IV"
+      },
+      {
+        "en": "Part V",
+        "hi": "भाग V"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fundamental Rights are enshrined in Part III (Articles 12–35) of the Indian Constitution. Part IV contains Directive Principles of State Policy.",
+      "hi": "मौलिक अधिकार भारतीय संविधान के भाग III (अनुच्छेद 12-35) में निहित हैं। भाग IV में राज्य नीति के निदेशक सिद्धांत हैं।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006472347",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "easy",
+    "question": {
+      "en": "The Panchayati Raj system in India has how many tiers?",
+      "hi": "भारत में पंचायती राज प्रणाली में कितने स्तर हैं?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "hi": "2"
+      },
+      {
+        "en": "3",
+        "hi": "3"
+      },
+      {
+        "en": "4",
+        "hi": "4"
+      },
+      {
+        "en": "5",
+        "hi": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Panchayati Raj system has 3 tiers: Gram Panchayat (village level), Panchayat Samiti (block level), and Zila Parishad (district level).",
+      "hi": "पंचायती राज प्रणाली में 3 स्तर हैं: ग्राम पंचायत (ग्राम स्तर), पंचायत समिति (ब्लॉक स्तर), और ज़िला परिषद (ज़िला स्तर)।"
+    },
+    "tags": [
+      "local-government",
+      "panchayati-raj"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473651",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Fundamental Rights in the Indian Constitution are guaranteed under:",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की गारंटी किसके तहत दी गई है:"
+    },
+    "options": [
+      {
+        "en": "Part II",
+        "hi": "भाग II"
+      },
+      {
+        "en": "Part III",
+        "hi": "भाग III"
+      },
+      {
+        "en": "Part IV",
+        "hi": "भाग IV"
+      },
+      {
+        "en": "Part V",
+        "hi": "भाग V"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fundamental Rights are enshrined in Part III (Articles 12–35) of the Indian Constitution. Part IV contains Directive Principles of State Policy.",
+      "hi": "मौलिक अधिकार भारतीय संविधान के भाग III (अनुच्छेद 12-35) में निहित हैं। भाग IV में राज्य नीति के निदेशक सिद्धांत हैं।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473719",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The idea of 'secularism' in the Indian Constitution means:",
+      "hi": "भारतीय संविधान में 'धर्मनिरपेक्षता' का विचार अर्थ है:"
+    },
+    "options": [
+      {
+        "en": "The state is against all religions",
+        "hi": "राज्य सभी धर्मों के खिलाफ है"
+      },
+      {
+        "en": "The state treats all religions equally",
+        "hi": "राज्य सभी धर्मों के साथ समान व्यवहार करता है"
+      },
+      {
+        "en": "Only one religion is promoted by the state",
+        "hi": "राज्य द्वारा केवल एक धर्म को बढ़ावा दिया जाता है"
+      },
+      {
+        "en": "Religion has no role in society",
+        "hi": "समाज में धर्म की कोई भूमिका नहीं है"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Indian secularism means the state has no official religion and treats all religions equally. It respects the right of individuals to follow any religion of their choice.",
+      "hi": "भारतीय धर्मनिरपेक्षता का अर्थ है कि राज्य का कोई आधिकारिक धर्म नहीं है और सभी धर्मों के साथ समान व्यवहार करता है। यह व्यक्तियों के अपनी पसंद के किसी भी धर्म का पालन करने के अधिकार का सम्मान करता है।"
+    },
+    "tags": [
+      "constitution",
+      "secularism"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473652",
+    "section": "social",
+    "topic": "polity",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Fundamental Rights in the Indian Constitution are guaranteed under:",
+      "hi": "भारतीय संविधान में मौलिक अधिकारों की गारंटी किसके तहत दी गई है:"
+    },
+    "options": [
+      {
+        "en": "Part II",
+        "hi": "भाग II"
+      },
+      {
+        "en": "Part III",
+        "hi": "भाग III"
+      },
+      {
+        "en": "Part IV",
+        "hi": "भाग IV"
+      },
+      {
+        "en": "Part V",
+        "hi": "भाग V"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Fundamental Rights are enshrined in Part III (Articles 12–35) of the Indian Constitution. Part IV contains Directive Principles of State Policy.",
+      "hi": "मौलिक अधिकार भारतीय संविधान के भाग III (अनुच्छेद 12-35) में निहित हैं। भाग IV में राज्य नीति के निदेशक सिद्धांत हैं।"
+    },
+    "tags": [
+      "constitution",
+      "fundamental-rights"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473954",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473314",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473907",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473131",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473466",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473855",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006473940",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474393",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474331",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474286",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474504",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474664",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474522",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647481",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474301",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_178047900647480",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474859",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474967",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474582",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474937",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006474320",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475875",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475849",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475339",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Project-based learning in Social Science helps students to:",
+      "hi": "सामाजिक विज्ञान में परियोजना-आधारित अधिगम छात्रों की मदद करता है:"
+    },
+    "options": [
+      {
+        "en": "Score higher marks in exams",
+        "hi": "परीक्षा में अधिक अंक प्राप्त करना"
+      },
+      {
+        "en": "Develop research skills and apply knowledge to real-world issues",
+        "hi": "शोध कौशल विकसित करना और ज्ञान को वास्तविक दुनिया के मुद्दों पर लागू करना"
+      },
+      {
+        "en": "Finish the syllabus faster",
+        "hi": "पाठ्यक्रम तेजी से पूरा करना"
+      },
+      {
+        "en": "Avoid classroom teaching",
+        "hi": "कक्षा शिक्षण से बचना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Project-based learning encourages students to investigate real-world problems, develop research and analytical skills, and connect classroom knowledge to practical situations.",
+      "hi": "परियोजना-आधारित अधिगम छात्रों को वास्तविक दुनिया की समस्याओं की जांच करने, शोध और विश्लेषणात्मक कौशल विकसित करने और कक्षा के ज्ञान को व्यावहारिक स्थितियों से जोड़ने के लिए प्रोत्साहित करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "project-based-learning"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475452",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The primary objective of teaching Social Science at the upper primary level is:",
+      "hi": "उच्च प्राथमिक स्तर पर सामाजिक विज्ञान पढ़ाने का प्राथमिक उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To memorize dates and events",
+        "hi": "तिथियों और घटनाओं को याद करना"
+      },
+      {
+        "en": "To develop critical thinking and social awareness",
+        "hi": "आलोचनात्मक सोच और सामाजिक जागरूकता विकसित करना"
+      },
+      {
+        "en": "To prepare students for competitive exams",
+        "hi": "छात्रों को प्रतियोगी परीक्षाओं के लिए तैयार करना"
+      },
+      {
+        "en": "To complete the syllabus within time",
+        "hi": "समय के भीतर पाठ्यक्रम पूरा करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Social Science teaching should aim to develop critical thinking, social awareness, and democratic values — not just factual recall.",
+      "hi": "सामाजिक विज्ञान शिक्षण का उद्देश्य आलोचनात्मक सोच, सामाजिक जागरूकता और लोकतांत्रिक मूल्यों का विकास करना होना चाहिए — न कि केवल तथ्यात्मक स्मरण।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "teaching-objectives"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475135",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  },
+  {
+    "id": "SST_GEN_1780479006475541",
+    "section": "social",
+    "topic": "sst-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is NOT a recommended method of assessment in Social Science?",
+      "hi": "निम्नलिखित में से कौन सा सामाजिक विज्ञान में मूल्यांकन की अनुशंसित विधि नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Open-book tests and portfolios",
+        "hi": "खुली किताब परीक्षण और पोर्टफोलियो"
+      },
+      {
+        "en": "Rote memorization tests with strict time limits",
+        "hi": "सख्त समय सीमा के साथ रटने पर आधारित परीक्षण"
+      },
+      {
+        "en": "Group discussions and debates",
+        "hi": "समूह चर्चा और वाद-विवाद"
+      },
+      {
+        "en": "Field visits and observation reports",
+        "hi": "क्षेत्र भ्रमण और अवलोकन रिपोर्ट"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 discourages rote-memorization based assessment. It recommends diverse methods like portfolios, projects, group work, and open-book tests for holistic evaluation.",
+      "hi": "NCF 2005 रटने पर आधारित मूल्यांकन को हतोत्साहित करता है। यह समग्र मूल्यांकन के लिए पोर्टफोलियो, परियोजनाओं, समूह कार्य और खुली किताब परीक्षणों जैसी विविध विधियों की अनुशंसा करता है।"
+    },
+    "tags": [
+      "sst-pedagogy",
+      "assessment"
+    ]
+  }
+]

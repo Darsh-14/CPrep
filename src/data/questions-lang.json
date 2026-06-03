@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "LNG001",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Language acquisition, as opposed to language learning, refers to:",
+      "hi": "भाषा अर्जन, भाषा अधिगम के विपरीत, संदर्भित करता है:"
+    },
+    "options": [
+      {
+        "en": "Formal, conscious study of language rules",
+        "hi": "भाषा नियमों का औपचारिक, सचेत अध्ययन"
+      },
+      {
+        "en": "Natural, subconscious process of picking up a language",
+        "hi": "भाषा को ग्रहण करने की प्राकृतिक, अवचेतन प्रक्रिया"
+      },
+      {
+        "en": "Memorizing grammar rules and vocabulary",
+        "hi": "व्याकरण नियमों और शब्दावली को याद करना"
+      },
+      {
+        "en": "Taking language proficiency tests",
+        "hi": "भाषा प्रवीणता परीक्षण देना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Language acquisition is a natural, subconscious process (like a child learning their mother tongue), while language learning is a formal, conscious process (like studying grammar in school).",
+      "hi": "भाषा अर्जन एक प्राकृतिक, अवचेतन प्रक्रिया है (जैसे बच्चा अपनी मातृभाषा सीखता है), जबकि भाषा अधिगम एक औपचारिक, सचेत प्रक्रिया है (जैसे स्कूल में व्याकरण का अध्ययन)।"
+    },
+    "tags": [
+      "acquisition-vs-learning",
+      "high-frequency"
+    ]
+  },
+  {
+    "id": "LNG002",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "The correct order of language skills development is:",
+      "hi": "भाषा कौशल विकास का सही क्रम है:"
+    },
+    "options": [
+      {
+        "en": "Reading, Writing, Listening, Speaking",
+        "hi": "पठन, लेखन, श्रवण, वाचन"
+      },
+      {
+        "en": "Listening, Speaking, Reading, Writing",
+        "hi": "श्रवण, वाचन, पठन, लेखन"
+      },
+      {
+        "en": "Speaking, Listening, Writing, Reading",
+        "hi": "वाचन, श्रवण, लेखन, पठन"
+      },
+      {
+        "en": "Writing, Reading, Speaking, Listening",
+        "hi": "लेखन, पठन, वाचन, श्रवण"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The natural order of language skill development is LSRW: Listening → Speaking → Reading → Writing. This follows the natural progression of how children learn language.",
+      "hi": "भाषा कौशल विकास का प्राकृतिक क्रम LSRW है: श्रवण → वाचन → पठन → लेखन। यह बच्चों की भाषा सीखने की प्राकृतिक प्रगति का अनुसरण करता है।"
+    },
+    "tags": [
+      "lsrw",
+      "language-skills",
+      "high-frequency"
+    ]
+  },
+  {
+    "id": "LNG003",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In a multilingual classroom, a teacher should:",
+      "hi": "बहुभाषी कक्षा में, शिक्षक को:"
+    },
+    "options": [
+      {
+        "en": "Strictly prohibit the use of mother tongue",
+        "hi": "मातृभाषा के उपयोग पर सख्ती से प्रतिबंध लगाना चाहिए"
+      },
+      {
+        "en": "Use multilingual strategies and value all languages",
+        "hi": "बहुभाषी रणनीतियों का उपयोग करना चाहिए और सभी भाषाओं को महत्व देना चाहिए"
+      },
+      {
+        "en": "Teach only in English",
+        "hi": "केवल अंग्रेजी में पढ़ाना चाहिए"
+      },
+      {
+        "en": "Separate students by their language groups",
+        "hi": "छात्रों को उनके भाषा समूहों द्वारा अलग करना चाहिए"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "NCF 2005 recommends using multilingual approaches where the child's home language is used as a resource. All languages should be respected and used as bridges for learning.",
+      "hi": "NCF 2005 बहुभाषी दृष्टिकोण का उपयोग करने की सिफारिश करता है जहाँ बच्चे की घरेलू भाषा को संसाधन के रूप में उपयोग किया जाता है। सभी भाषाओं का सम्मान किया जाना चाहिए और सीखने के लिए सेतु के रूप में उपयोग किया जाना चाहिए।"
+    },
+    "tags": [
+      "multilingual",
+      "classroom-practice"
+    ]
+  },
+  {
+    "id": "LNG004",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Teaching-Learning Materials (TLMs) in language education include:",
+      "hi": "भाषा शिक्षा में शिक्षण-अधिगम सामग्री (TLM) में शामिल हैं:"
+    },
+    "options": [
+      {
+        "en": "Only textbooks prescribed by the board",
+        "hi": "केवल बोर्ड द्वारा निर्धारित पाठ्यपुस्तकें"
+      },
+      {
+        "en": "Charts, flashcards, stories, puppets, and digital media",
+        "hi": "चार्ट, फ्लैशकार्ड, कहानियां, कठपुतलियां, और डिजिटल मीडिया"
+      },
+      {
+        "en": "Punishment tools for discipline",
+        "hi": "अनुशासन के लिए दंड उपकरण"
+      },
+      {
+        "en": "Question papers from previous exams only",
+        "hi": "केवल पिछली परीक्षाओं के प्रश्न पत्र"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "TLMs include a wide range of materials beyond textbooks — charts, flashcards, stories, puppets, digital media, newspapers, and real-life materials that make learning engaging.",
+      "hi": "TLM में पाठ्यपुस्तकों से परे सामग्रियों की विस्तृत श्रृंखला शामिल है — चार्ट, फ्लैशकार्ड, कहानियां, कठपुतलियां, डिजिटल मीडिया, समाचार पत्र, और वास्तविक जीवन की सामग्री जो सीखने को आकर्षक बनाती है।"
+    },
+    "tags": [
+      "tlm",
+      "teaching-materials"
+    ]
+  },
+  {
+    "id": "LNG005",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Noam Chomsky's Language Acquisition Device (LAD) theory suggests that:",
+      "hi": "नोम चॉम्स्की का भाषा अर्जन उपकरण (LAD) सिद्धांत सुझाव देता है:"
+    },
+    "options": [
+      {
+        "en": "Language is learned only through imitation",
+        "hi": "भाषा केवल अनुकरण के माध्यम से सीखी जाती है"
+      },
+      {
+        "en": "Children are born with an innate ability to learn language",
+        "hi": "बच्चे भाषा सीखने की जन्मजात क्षमता के साथ पैदा होते हैं"
+      },
+      {
+        "en": "Language can only be taught formally",
+        "hi": "भाषा केवल औपचारिक रूप से सिखाई जा सकती है"
+      },
+      {
+        "en": "Adults learn language better than children",
+        "hi": "वयस्क बच्चों से बेहतर भाषा सीखते हैं"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Chomsky proposed that humans are born with a Language Acquisition Device — an innate, biological ability that allows children to naturally acquire the grammar of any language they are exposed to.",
+      "hi": "चॉम्स्की ने प्रस्तावित किया कि मनुष्य एक भाषा अर्जन उपकरण के साथ पैदा होते हैं — एक जन्मजात, जैविक क्षमता जो बच्चों को किसी भी भाषा का व्याकरण स्वाभाविक रूप से अर्जित करने की अनुमति देती है।"
+    },
+    "tags": [
+      "chomsky",
+      "lad",
+      "language-acquisition"
+    ]
+  },
+  {
+    "id": "LNG006",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Remedial teaching in language is meant for:",
+      "hi": "भाषा में उपचारात्मक शिक्षण का उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "Gifted students who need advanced content",
+        "hi": "प्रतिभाशाली छात्र जिन्हें उन्नत सामग्री चाहिए"
+      },
+      {
+        "en": "Students who face specific difficulties in language learning",
+        "hi": "छात्र जो भाषा सीखने में विशिष्ट कठिनाइयों का सामना करते हैं"
+      },
+      {
+        "en": "Teachers who need training",
+        "hi": "शिक्षक जिन्हें प्रशिक्षण की आवश्यकता है"
+      },
+      {
+        "en": "Students who are already proficient",
+        "hi": "छात्र जो पहले से प्रवीण हैं"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Remedial teaching provides targeted support to students who have specific learning difficulties, helping them overcome gaps in their language skills through individualized instruction.",
+      "hi": "उपचारात्मक शिक्षण उन छात्रों को लक्षित सहायता प्रदान करता है जिनकी विशिष्ट सीखने की कठिनाइयां हैं, व्यक्तिगत शिक्षण के माध्यम से उनके भाषा कौशल में अंतर को दूर करने में मदद करता है।"
+    },
+    "tags": [
+      "remedial-teaching",
+      "language-difficulties"
+    ]
+  },
+  {
+    "id": "LNG007",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Grammar-Translation Method of language teaching focuses primarily on:",
+      "hi": "भाषा शिक्षण की व्याकरण-अनुवाद विधि मुख्य रूप से केंद्रित है:"
+    },
+    "options": [
+      {
+        "en": "Speaking and listening skills",
+        "hi": "बोलने और सुनने के कौशल पर"
+      },
+      {
+        "en": "Reading and writing through translation and grammar rules",
+        "hi": "अनुवाद और व्याकरण नियमों के माध्यम से पठन और लेखन पर"
+      },
+      {
+        "en": "Communicative competence in real situations",
+        "hi": "वास्तविक स्थितियों में संवाद क्षमता पर"
+      },
+      {
+        "en": "Phonetics and pronunciation",
+        "hi": "ध्वनिविज्ञान और उच्चारण पर"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Grammar-Translation Method focuses on reading and writing by learning grammar rules and translating sentences between languages. It is considered a traditional, less communicative approach.",
+      "hi": "व्याकरण-अनुवाद विधि व्याकरण नियमों को सीखकर और भाषाओं के बीच वाक्यों का अनुवाद करके पठन और लेखन पर केंद्रित है। इसे एक पारंपरिक, कम संवादात्मक दृष्टिकोण माना जाता है।"
+    },
+    "tags": [
+      "teaching-methods",
+      "grammar-translation"
+    ]
+  },
+  {
+    "id": "LNG008",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Dyslexia is a learning difficulty primarily associated with:",
+      "hi": "डिस्लेक्सिया एक सीखने की कठिनाई है जो मुख्य रूप से संबंधित है:"
+    },
+    "options": [
+      {
+        "en": "Mathematical calculations",
+        "hi": "गणितीय गणनाओं से"
+      },
+      {
+        "en": "Reading and writing",
+        "hi": "पठन और लेखन से"
+      },
+      {
+        "en": "Physical coordination",
+        "hi": "शारीरिक समन्वय से"
+      },
+      {
+        "en": "Social interaction",
+        "hi": "सामाजिक बातचीत से"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dyslexia is a specific learning disability that affects reading, writing, and spelling. It is not related to intelligence — children with dyslexia need specialized teaching strategies.",
+      "hi": "डिस्लेक्सिया एक विशिष्ट सीखने की अक्षमता है जो पठन, लेखन और वर्तनी को प्रभावित करती है। यह बुद्धि से संबंधित नहीं है — डिस्लेक्सिया वाले बच्चों को विशेष शिक्षण रणनीतियों की आवश्यकता होती है।"
+    },
+    "tags": [
+      "dyslexia",
+      "learning-disabilities",
+      "high-frequency"
+    ]
+  },
+  {
+    "id": "LNG009",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Communicative Approach to language teaching emphasizes:",
+      "hi": "भाषा शिक्षण का संवादात्मक दृष्टिकोण इस पर जोर देता है:"
+    },
+    "options": [
+      {
+        "en": "Memorizing grammar rules",
+        "hi": "व्याकरण नियमों को याद करना"
+      },
+      {
+        "en": "Using language for real-life communication purposes",
+        "hi": "वास्तविक जीवन में संवाद उद्देश्यों के लिए भाषा का उपयोग करना"
+      },
+      {
+        "en": "Translating texts from one language to another",
+        "hi": "एक भाषा से दूसरी भाषा में पाठों का अनुवाद करना"
+      },
+      {
+        "en": "Dictation and rote writing",
+        "hi": "श्रुतलेख और रटकर लिखना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Communicative Approach focuses on developing the ability to use language effectively in real-world situations, emphasizing meaningful interaction over grammar drills.",
+      "hi": "संवादात्मक दृष्टिकोण वास्तविक दुनिया की स्थितियों में भाषा का प्रभावी ढंग से उपयोग करने की क्षमता विकसित करने पर केंद्रित है, व्याकरण अभ्यासों पर सार्थक बातचीत को प्राथमिकता देता है।"
+    },
+    "tags": [
+      "communicative-approach",
+      "teaching-methods"
+    ]
+  },
+  {
+    "id": "LNG010",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Continuous and Comprehensive Evaluation (CCE) in language assessment includes:",
+      "hi": "भाषा मूल्यांकन में सतत और व्यापक मूल्यांकन (CCE) में शामिल है:"
+    },
+    "options": [
+      {
+        "en": "Only written final exams",
+        "hi": "केवल लिखित अंतिम परीक्षा"
+      },
+      {
+        "en": "Both scholastic and co-scholastic areas assessed regularly",
+        "hi": "शैक्षिक और सह-शैक्षिक दोनों क्षेत्रों का नियमित मूल्यांकन"
+      },
+      {
+        "en": "Only oral tests",
+        "hi": "केवल मौखिक परीक्षण"
+      },
+      {
+        "en": "Marks-based ranking system",
+        "hi": "अंक-आधारित रैंकिंग प्रणाली"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "CCE assesses both scholastic (academic) and co-scholastic (life skills, attitudes, values) areas through regular, continuous assessments rather than a single final exam.",
+      "hi": "CCE शैक्षिक (अकादमिक) और सह-शैक्षिक (जीवन कौशल, दृष्टिकोण, मूल्य) दोनों क्षेत्रों का एक अंतिम परीक्षा के बजाय नियमित, सतत मूल्यांकन के माध्यम से आकलन करता है।"
+    },
+    "tags": [
+      "cce",
+      "assessment",
+      "high-frequency"
+    ]
+  },
+  {
+    "id": "LNG011",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following is most important in language teaching?",
+      "hi": "भाषा शिक्षण में निम्नलिखित में से क्या सबसे महत्वपूर्ण है?"
+    },
+    "options": [
+      {
+        "en": "Standardized tests",
+        "hi": "मानकीकृत परीक्षण"
+      },
+      {
+        "en": "Language rich environment",
+        "hi": "भाषा समृद्ध परिवेश"
+      },
+      {
+        "en": "Thorough knowledge of grammar rules",
+        "hi": "व्याकरण के नियमों का गहन ज्ञान"
+      },
+      {
+        "en": "Memorizing textbooks",
+        "hi": "पाठ्यपुस्तकों को रटना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A language-rich environment provides natural exposure and opportunities to use the language, which is crucial for language acquisition.",
+      "hi": "एक भाषा समृद्ध परिवेश भाषा के उपयोग के लिए प्राकृतिक अवसर प्रदान करता है, जो भाषा अर्जन के लिए अत्यंत महत्वपूर्ण है।"
+    },
+    "tags": [
+      "hindi-pedagogy",
+      "language-environment"
+    ]
+  },
+  {
+    "id": "LNG012",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The main objective of primary level language teaching is:",
+      "hi": "प्राथमिक स्तर पर भाषा शिक्षण का मुख्य उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To make children literary experts",
+        "hi": "बच्चों को साहित्यिक विशेषज्ञ बनाना"
+      },
+      {
+        "en": "To develop independent thinking and expression",
+        "hi": "स्वतंत्र सोच और अभिव्यक्ति का विकास करना"
+      },
+      {
+        "en": "To teach them foreign languages",
+        "hi": "उन्हें विदेशी भाषाएँ सिखाना"
+      },
+      {
+        "en": "To memorize maximum vocabulary",
+        "hi": "अधिकतम शब्दावली याद करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The primary goal is to enable children to express their thoughts freely and logically.",
+      "hi": "प्राथमिक लक्ष्य बच्चों को अपने विचारों को स्वतंत्र रूप से और तार्किक रूप से व्यक्त करने में सक्षम बनाना है।"
+    },
+    "tags": [
+      "hindi-pedagogy",
+      "objectives"
+    ]
+  },
+  {
+    "id": "LNG013",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit pedagogy, the 'Bhandarkar Method' is also known as:",
+      "hi": "संस्कृत शिक्षाशास्त्र में, 'भंडारकर विधि' को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Direct Method (Pratyaksha Vidhi)",
+        "hi": "प्रत्यक्ष विधि"
+      },
+      {
+        "en": "Grammar-Translation Method (Vyakaran-Anuvad Vidhi)",
+        "hi": "व्याकरण-अनुवाद विधि"
+      },
+      {
+        "en": "Structural Approach",
+        "hi": "संरचनात्मक उपागम"
+      },
+      {
+        "en": "Pathshala Method",
+        "hi": "पाठशाला विधि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. Ramkrishna Gopal Bhandarkar developed the Grammar-Translation method for teaching Sanskrit to modern students.",
+      "hi": "डॉ. रामकृष्ण गोपाल भंडारकर ने आधुनिक छात्रों को संस्कृत पढ़ाने के लिए व्याकरण-अनुवाद विधि विकसित की थी।"
+    },
+    "tags": [
+      "sanskrit-pedagogy",
+      "teaching-methods"
+    ]
+  },
+  {
+    "id": "LNG014",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is considered the most effective audio-visual aid for teaching Sanskrit pronunciation?",
+      "hi": "संस्कृत उच्चारण सिखाने के लिए निम्नलिखित में से किसे सबसे प्रभावी श्रव्य-दृश्य सामग्री माना जाता है?"
+    },
+    "options": [
+      {
+        "en": "Blackboard",
+        "hi": "श्यामपट्ट"
+      },
+      {
+        "en": "Language Laboratory",
+        "hi": "भाषा प्रयोगशाला"
+      },
+      {
+        "en": "Textbook",
+        "hi": "पाठ्यपुस्तक"
+      },
+      {
+        "en": "Flashcards",
+        "hi": "फ्लैशकार्ड"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A language laboratory allows students to listen to native or correct pronunciation and record their own voices for comparison and correction.",
+      "hi": "भाषा प्रयोगशाला छात्रों को सही उच्चारण सुनने और तुलना तथा सुधार के लिए अपनी आवाज रिकॉर्ड करने की अनुमति देती है।"
+    },
+    "tags": [
+      "sanskrit-pedagogy",
+      "tlm"
+    ]
+  },
+  {
+    "id": "LNG015",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit pedagogy: भाषा-अधिगमस्य कृते किं सर्वाधिकं महत्त्वपूर्णम्?",
+      "hi": "संस्कृत शिक्षाशास्त्र: भाषा-अधिगमस्य कृते किं सर्वाधिकं महत्त्वपूर्णम्?"
+    },
+    "options": [
+      {
+        "en": "पाठ्यपुस्तकम् (Textbook)",
+        "hi": "पाठ्यपुस्तकम्"
+      },
+      {
+        "en": "व्याकरण-नियमाः (Grammar rules)",
+        "hi": "व्याकरण-नियमाः"
+      },
+      {
+        "en": "समृद्ध-भाषिक-परिवेशः (Rich environment)",
+        "hi": "समृद्ध-भाषिक-परिवेशः"
+      },
+      {
+        "en": "परीक्षा (Exam)",
+        "hi": "परीक्षा"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A rich linguistic environment is the most important factor in language learning.",
+      "hi": "आधुनिक रचनावादी शिक्षाशास्त्र के अनुसार भाषा सीखने में समृद्ध भाषिक परिवेश सबसे महत्वपूर्ण कारक है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG016",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "In Sanskrit teaching: डिस्लेक्सिया (Dyslexia) इत्यनेन कः विकारः सम्बद्धः?",
+      "hi": "संस्कृत शिक्षण में: डिस्लेक्सिया (Dyslexia) इत्यनेन कः विकारः सम्बद्धः?"
+    },
+    "options": [
+      {
+        "en": "पठन-विकारः (Reading)",
+        "hi": "पठन-विकारः"
+      },
+      {
+        "en": "लेखन-विकारः (Writing)",
+        "hi": "लेखन-विकारः"
+      },
+      {
+        "en": "गणितीय-विकारः (Math)",
+        "hi": "गणितीय-विकारः"
+      },
+      {
+        "en": "श्रवण-विकारः (Hearing)",
+        "hi": "श्रवण-विकारः"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dyslexia is specifically related to a reading disorder.",
+      "hi": "डिस्लेक्सिया विशेष रूप से पठन विकार (पठन-विकारः) से संबंधित है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG017",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit methodology: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?",
+      "hi": "संस्कृत कार्यप्रणाली: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?"
+    },
+    "options": [
+      {
+        "en": "नियमात् उदाहरणं प्रति (Rule to example)",
+        "hi": "नियमात् उदाहरणं प्रति"
+      },
+      {
+        "en": "उदाहरणात् नियमं प्रति (Example to rule)",
+        "hi": "उदाहरणात् नियमं प्रति"
+      },
+      {
+        "en": "कण्ठस्थीकरणम् (Rote)",
+        "hi": "कण्ठस्थीकरणम्"
+      },
+      {
+        "en": "अनुवादः (Translation)",
+        "hi": "अनुवादः"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Inductive Method proceeds from specific examples to general rules.",
+      "hi": "आगमन विधि विशिष्ट उदाहरणों से सामान्य नियमों की ओर (उदाहरणात् नियमं प्रति) बढ़ती है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG020",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following is a key objective of teaching poetry at the primary level?",
+      "hi": "प्राथमिक स्तर पर कविता शिक्षण का मुख्य उद्देश्य निम्नलिखित में से क्या है?"
+    },
+    "options": [
+      {
+        "en": "To learn grammar rules",
+        "hi": "व्याकरण के नियम सीखना"
+      },
+      {
+        "en": "Enjoyment and appreciation",
+        "hi": "आनंद और सराहना"
+      },
+      {
+        "en": "Vocabulary memorization",
+        "hi": "शब्दावली संस्मरण"
+      },
+      {
+        "en": "Improving handwriting",
+        "hi": "लिखावट में सुधार"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The primary objective of poetry is enjoyment and aesthetic appreciation.",
+      "hi": "कविता का प्राथमिक उद्देश्य आनंद और सौंदर्य की सराहना है।"
+    },
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "LNG021",
+    "section": "language",
+    "topic": "hindi-grammar",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the synonym of the Hindi word 'कमल' (Lotus)?",
+      "hi": "'कमल' शब्द का पर्यायवाची क्या है?"
+    },
+    "options": [
+      {
+        "en": "जलद",
+        "hi": "जलद"
+      },
+      {
+        "en": "पंकज",
+        "hi": "पंकज"
+      },
+      {
+        "en": "नीरद",
+        "hi": "नीरद"
+      },
+      {
+        "en": "वारिद",
+        "hi": "वारिद"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "'पंकज' means lotus.",
+      "hi": "'पंकज' का अर्थ कमल होता है।"
+    },
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG022",
+    "section": "language",
+    "topic": "hindi-grammar",
+    "difficulty": "easy",
+    "question": {
+      "en": "Identify the Sandhi in 'विद्यालय' (Vidyalaya).",
+      "hi": "'विद्यालय' में कौन सी संधि है?"
+    },
+    "options": [
+      {
+        "en": "Guna Sandhi",
+        "hi": "गुण संधि"
+      },
+      {
+        "en": "Dirgha Sandhi",
+        "hi": "दीर्घ संधि"
+      },
+      {
+        "en": "Vriddhi Sandhi",
+        "hi": "वृद्धि संधि"
+      },
+      {
+        "en": "Yan Sandhi",
+        "hi": "यण संधि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Vidyalaya is Vidya + Alaya (Dirgha Sandhi).",
+      "hi": "विद्या + आलय = विद्यालय (दीर्घ संधि)।"
+    },
+    "tags": [
+      "sandhi"
+    ]
+  },
+  {
+    "id": "LNG023",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit: 'गच्छति' पदे कः लकारः? (Which tense is in 'गच्छति'?)",
+      "hi": "'गच्छति' पदे कः लकारः? ('गच्छति' में कौन सा लकार है?)"
+    },
+    "options": [
+      {
+        "en": "लट् लकारः (Present Tense)",
+        "hi": "लट् लकारः (वर्तमान काल)"
+      },
+      {
+        "en": "लृट् लकारः (Future Tense)",
+        "hi": "लृट् लकारः (भविष्य काल)"
+      },
+      {
+        "en": "लङ् लकारः (Past Tense)",
+        "hi": "लङ् लकारः (भूतकाल)"
+      },
+      {
+        "en": "लोट् लकारः (Imperative)",
+        "hi": "लोट् लकारः (आज्ञार्थक)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "'गच्छति' is Latt Lakar (Present Tense) of root 'गम्'.",
+      "hi": "'गच्छति' 'गम्' धातु का लट् लकार (वर्तमान काल) है।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG024",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "hard",
+    "question": {
+      "en": "'रामः ग्रामं गच्छति' - अत्र 'ग्रामं' पदे का विभक्तिः? (Which case is 'ग्रामं'?)",
+      "hi": "'रामः ग्रामं गच्छति' - अत्र 'ग्रामं' पदे का विभक्तिः? ('ग्रामं' में कौन सी विभक्ति है?)"
+    },
+    "options": [
+      {
+        "en": "प्रथमा",
+        "hi": "प्रथमा"
+      },
+      {
+        "en": "द्वितीया",
+        "hi": "द्वितीया"
+      },
+      {
+        "en": "तृतीया",
+        "hi": "तृतीया"
+      },
+      {
+        "en": "चतुर्थी",
+        "hi": "चतुर्थी"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "'ग्रामं' is the object (Karma), so it uses the accusative case (Dvitiya Vibhakti).",
+      "hi": "'ग्रामं' कर्म है, इसलिए इसमें द्वितीया विभक्ति का प्रयोग हुआ है।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG025",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Multilingualism in a language classroom should be seen as:",
+      "hi": "भाषा कक्षा में बहुभाषिकता को किस रूप में देखा जाना चाहिए?"
+    },
+    "options": [
+      {
+        "en": "A hindrance",
+        "hi": "एक बाधा"
+      },
+      {
+        "en": "A complex challenge",
+        "hi": "एक जटिल चुनौती"
+      },
+      {
+        "en": "A resource",
+        "hi": "एक संसाधन"
+      },
+      {
+        "en": "An interference",
+        "hi": "एक हस्तक्षेप"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multilingualism is considered an asset and a resource in language pedagogy.",
+      "hi": "बहुभाषिकता को भाषा शिक्षाशास्त्र में एक संपत्ति और संसाधन माना जाता है।"
+    },
+    "tags": [
+      "multilingualism"
+    ]
+  },
+  {
+    "id": "LNG026",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Continuous and Comprehensive Evaluation (CCE) mainly focuses on:",
+      "hi": "सतत और व्यापक मूल्यांकन (CCE) मुख्य रूप से किस पर केंद्रित है?"
+    },
+    "options": [
+      {
+        "en": "Only academic achievements",
+        "hi": "केवल शैक्षणिक उपलब्धियां"
+      },
+      {
+        "en": "Holistic development",
+        "hi": "समग्र विकास"
+      },
+      {
+        "en": "Passing exams",
+        "hi": "परीक्षा पास करना"
+      },
+      {
+        "en": "Rote learning",
+        "hi": "रटंत विद्या"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "CCE evaluates both scholastic and co-scholastic areas for holistic development.",
+      "hi": "CCE समग्र विकास के लिए शैक्षिक और सह-शैक्षिक दोनों क्षेत्रों का मूल्यांकन करता है।"
+    },
+    "tags": [
+      "cce"
+    ]
+  },
+  {
+    "id": "LNG027",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (What is the main objective of storytelling method?)",
+      "hi": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (कहानी सुनने की विधि का मुख्य उद्देश्य क्या है?)"
+    },
+    "options": [
+      {
+        "en": "मनोरञ्जनम्",
+        "hi": "मनोरञ्जनम् (मनोरंजन)"
+      },
+      {
+        "en": "कल्पनाशक्तेः विकासः",
+        "hi": "कल्पनाशक्तेः विकासः (कल्पना शक्ति का विकास)"
+      },
+      {
+        "en": "विश्रामः",
+        "hi": "विश्रामः (आराम)"
+      },
+      {
+        "en": "अनुशासनम्",
+        "hi": "अनुशासनम् (अनुशासन)"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Storytelling mainly develops imagination and listening comprehension.",
+      "hi": "कहानी सुनना मुख्य रूप से कल्पना शक्ति और श्रवण समझ को विकसित करता है।"
+    },
+    "tags": [
+      "sanskrit",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "LNG028",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "easy",
+    "question": {
+      "en": "संस्कृतभाषायां कति वचनानि सन्ति? (How many numbers/Vachanas are there in Sanskrit?)",
+      "hi": "संस्कृतभाषायां कति वचनानि सन्ति? (संस्कृत में कितने वचन हैं?)"
+    },
+    "options": [
+      {
+        "en": "एकम् (1)",
+        "hi": "एकम् (1)"
+      },
+      {
+        "en": "द्वे (2)",
+        "hi": "द्वे (2)"
+      },
+      {
+        "en": "त्रीणि (3)",
+        "hi": "त्रीणि (3)"
+      },
+      {
+        "en": "चत्वारि (4)",
+        "hi": "चत्वारि (4)"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Sanskrit has 3 Vachanas: Ekavachana, Dvivachana, Bahuvachana.",
+      "hi": "संस्कृत में 3 वचन होते हैं: एकवचन, द्विवचन, बहुवचन।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG029",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "easy",
+    "question": {
+      "en": "संस्कृतभाषायां कति लिङ्गानि सन्ति? (How many genders are there in Sanskrit?)",
+      "hi": "संस्कृतभाषायां कति लिङ्गानि सन्ति? (संस्कृत में कितने लिंग हैं?)"
+    },
+    "options": [
+      {
+        "en": "एकम् (1)",
+        "hi": "एकम् (1)"
+      },
+      {
+        "en": "द्वे (2)",
+        "hi": "द्वे (2)"
+      },
+      {
+        "en": "त्रीणि (3)",
+        "hi": "त्रीणि (3)"
+      },
+      {
+        "en": "चत्वारि (4)",
+        "hi": "चत्वारि (4)"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Sanskrit has 3 genders: Pulinga, Strilinga, Napumsakalinga.",
+      "hi": "संस्कृत में 3 लिंग होते हैं: पुल्लिंग, स्त्रीलिंग, नपुंसकलिंग।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG030",
+    "section": "language",
+    "topic": "hindi-grammar",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following is a correct example of 'द्विगु समास' (Dvigu Samas)?",
+      "hi": "निम्नलिखित में से कौन सा 'द्विगु समास' का सही उदाहरण है?"
+    },
+    "options": [
+      {
+        "en": "माता-पिता",
+        "hi": "माता-पिता"
+      },
+      {
+        "en": "नीलकंठ",
+        "hi": "नीलकंठ"
+      },
+      {
+        "en": "त्रिभुवन",
+        "hi": "त्रिभुवन"
+      },
+      {
+        "en": "यथाशक्ति",
+        "hi": "यथाशक्ति"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Dvigu Samas has a numerical first word. 'त्रिभुवन' means three worlds.",
+      "hi": "द्विगु समास का पहला पद संख्यावाचक होता है। 'त्रिभुवन' का अर्थ है तीन भुवन।"
+    },
+    "tags": [
+      "samas"
+    ]
+  },
+  {
+    "id": "LNG031",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "B.F. Skinner believed that language is learned primarily through:",
+      "hi": "बी.एफ. स्किनर का मानना था कि भाषा मुख्य रूप से किसके माध्यम से सीखी जाती है?"
+    },
+    "options": [
+      {
+        "en": "Innate ability",
+        "hi": "जन्मजात क्षमता"
+      },
+      {
+        "en": "Imitation and reinforcement",
+        "hi": "अनुकरण और सुदृढीकरण"
+      },
+      {
+        "en": "Social interaction",
+        "hi": "सामाजिक संपर्क"
+      },
+      {
+        "en": "Cognitive development",
+        "hi": "संज्ञानात्मक विकास"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Skinner's behaviorist theory emphasizes imitation, practice, and reinforcement.",
+      "hi": "स्किनर का व्यवहारवादी सिद्धांत अनुकरण, अभ्यास और सुदृढीकरण पर जोर देता है।"
+    },
+    "tags": [
+      "skinner"
+    ]
+  },
+  {
+    "id": "LNG032",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "भाषा-कौशलेषु अन्तिमं कौशलं किम्? (Which is the final language skill?)",
+      "hi": "भाषा-कौशलेषु अन्तिमं कौशलं किम्? (भाषा कौशलों में अंतिम कौशल कौन सा है?)"
+    },
+    "options": [
+      {
+        "en": "श्रवणम्",
+        "hi": "श्रवणम् (सुनना)"
+      },
+      {
+        "en": "भाषणम्",
+        "hi": "भाषणम् (बोलना)"
+      },
+      {
+        "en": "पठनम्",
+        "hi": "पठनम् (पढ़ना)"
+      },
+      {
+        "en": "लेखनम्",
+        "hi": "लेखनम् (लिखना)"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "In LSRW, Writing (लेखनम्) is the final productive skill.",
+      "hi": "LSRW (सुनना, बोलना, पढ़ना, लिखना) में लिखना (लेखनम्) अंतिम उत्पादक कौशल है।"
+    },
+    "tags": [
+      "sanskrit",
+      "lsrw"
+    ]
+  },
+  {
+    "id": "LNG033",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "medium",
+    "question": {
+      "en": "सुबन्त-तिङन्तयोः का संज्ञा भवति? (What is a word with Sup and Ting affixes called?)",
+      "hi": "सुबन्त-तिङन्तयोः का संज्ञा भवति? (सुबन्त और तिङन्त की क्या संज्ञा होती है?)"
+    },
+    "options": [
+      {
+        "en": "पदम्",
+        "hi": "पदम् (पद)"
+      },
+      {
+        "en": "वाक्यम्",
+        "hi": "वाक्यम् (वाक्य)"
+      },
+      {
+        "en": "वर्णः",
+        "hi": "वर्णः (वर्ण)"
+      },
+      {
+        "en": "धातुः",
+        "hi": "धातुः (धातु)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "'सुप्तिङन्तं पदम्' - Words ending in Sup (noun suffixes) and Ting (verb suffixes) are called Pada.",
+      "hi": "'सुप्तिङन्तं पदम्' - सुप् और तिङ् प्रत्यय वाले शब्दों को पद कहा जाता है।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG034",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of these is a productive language skill?",
+      "hi": "इनमें से कौन सा उत्पादक भाषा कौशल है?"
+    },
+    "options": [
+      {
+        "en": "Listening",
+        "hi": "सुनना"
+      },
+      {
+        "en": "Reading",
+        "hi": "पढ़ना"
+      },
+      {
+        "en": "Speaking",
+        "hi": "बोलना"
+      },
+      {
+        "en": "Comprehending",
+        "hi": "समझना"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Speaking and Writing are productive skills. Listening and Reading are receptive skills.",
+      "hi": "बोलना और लिखना उत्पादक कौशल हैं। सुनना और पढ़ना ग्रहणात्मक कौशल हैं।"
+    },
+    "tags": [
+      "productive-skills"
+    ]
+  },
+  {
+    "id": "LNG1780439098436022",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit: 'गच्छति' पदे कः लकारः? (Which tense is in 'गच्छति'?)",
+      "hi": "'गच्छति' पदे कः लकारः? ('गच्छति' में कौन सा लकार है?)"
+    },
+    "options": [
+      {
+        "en": "लट् लकारः (Present Tense)",
+        "hi": "लट् लकारः (वर्तमान काल)"
+      },
+      {
+        "en": "लृट् लकारः (Future Tense)",
+        "hi": "लृट् लकारः (भविष्य काल)"
+      },
+      {
+        "en": "लङ् लकारः (Past Tense)",
+        "hi": "लङ् लकारः (भूतकाल)"
+      },
+      {
+        "en": "लोट् लकारः (Imperative)",
+        "hi": "लोट् लकारः (आज्ञार्थक)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "'गच्छति' is Latt Lakar (Present Tense) of root 'गम्'.",
+      "hi": "'गच्छति' 'गम्' धातु का लट् लकार (वर्तमान काल) है।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG1780439098436916",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit methodology: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?",
+      "hi": "संस्कृत कार्यप्रणाली: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?"
+    },
+    "options": [
+      {
+        "en": "नियमात् उदाहरणं प्रति (Rule to example)",
+        "hi": "नियमात् उदाहरणं प्रति"
+      },
+      {
+        "en": "उदाहरणात् नियमं प्रति (Example to rule)",
+        "hi": "उदाहरणात् नियमं प्रति"
+      },
+      {
+        "en": "कण्ठस्थीकरणम् (Rote)",
+        "hi": "कण्ठस्थीकरणम्"
+      },
+      {
+        "en": "अनुवादः (Translation)",
+        "hi": "अनुवादः"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Inductive Method proceeds from specific examples to general rules.",
+      "hi": "आगमन विधि विशिष्ट उदाहरणों से सामान्य नियमों की ओर (उदाहरणात् नियमं प्रति) बढ़ती है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG1780439098436315",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (What is the main objective of storytelling method?)",
+      "hi": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (कहानी सुनने की विधि का मुख्य उद्देश्य क्या है?)"
+    },
+    "options": [
+      {
+        "en": "मनोरञ्जनम्",
+        "hi": "मनोरञ्जनम् (मनोरंजन)"
+      },
+      {
+        "en": "कल्पनाशक्तेः विकासः",
+        "hi": "कल्पनाशक्तेः विकासः (कल्पना शक्ति का विकास)"
+      },
+      {
+        "en": "विश्रामः",
+        "hi": "विश्रामः (आराम)"
+      },
+      {
+        "en": "अनुशासनम्",
+        "hi": "अनुशासनम् (अनुशासन)"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Storytelling mainly develops imagination and listening comprehension.",
+      "hi": "कहानी सुनना मुख्य रूप से कल्पना शक्ति और श्रवण समझ को विकसित करता है।"
+    },
+    "tags": [
+      "sanskrit",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "LNG1780439098436015",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Multilingualism in a language classroom should be seen as:",
+      "hi": "भाषा कक्षा में बहुभाषिकता को किस रूप में देखा जाना चाहिए?"
+    },
+    "options": [
+      {
+        "en": "A hindrance",
+        "hi": "एक बाधा"
+      },
+      {
+        "en": "A complex challenge",
+        "hi": "एक जटिल चुनौती"
+      },
+      {
+        "en": "A resource",
+        "hi": "एक संसाधन"
+      },
+      {
+        "en": "An interference",
+        "hi": "एक हस्तक्षेप"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multilingualism is considered an asset and a resource in language pedagogy.",
+      "hi": "बहुभाषिकता को भाषा शिक्षाशास्त्र में एक संपत्ति और संसाधन माना जाता है।"
+    },
+    "tags": [
+      "multilingualism"
+    ]
+  },
+  {
+    "id": "LNG1780439098436372",
+    "section": "language",
+    "topic": "sanskrit-grammar",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit: 'गच्छति' पदे कः लकारः? (Which tense is in 'गच्छति'?)",
+      "hi": "'गच्छति' पदे कः लकारः? ('गच्छति' में कौन सा लकार है?)"
+    },
+    "options": [
+      {
+        "en": "लट् लकारः (Present Tense)",
+        "hi": "लट् लकारः (वर्तमान काल)"
+      },
+      {
+        "en": "लृट् लकारः (Future Tense)",
+        "hi": "लृट् लकारः (भविष्य काल)"
+      },
+      {
+        "en": "लङ् लकारः (Past Tense)",
+        "hi": "लङ् लकारः (भूतकाल)"
+      },
+      {
+        "en": "लोट् लकारः (Imperative)",
+        "hi": "लोट् लकारः (आज्ञार्थक)"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "'गच्छति' is Latt Lakar (Present Tense) of root 'गम्'.",
+      "hi": "'गच्छति' 'गम्' धातु का लट् लकार (वर्तमान काल) है।"
+    },
+    "tags": [
+      "sanskrit",
+      "grammar"
+    ]
+  },
+  {
+    "id": "LNG1780439098436340",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Remedial teaching in language is meant for:",
+      "hi": "भाषा में उपचारात्मक शिक्षण का उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "Gifted students who need advanced content",
+        "hi": "प्रतिभाशाली छात्र जिन्हें उन्नत सामग्री चाहिए"
+      },
+      {
+        "en": "Students who face specific difficulties in language learning",
+        "hi": "छात्र जो भाषा सीखने में विशिष्ट कठिनाइयों का सामना करते हैं"
+      },
+      {
+        "en": "Teachers who need training",
+        "hi": "शिक्षक जिन्हें प्रशिक्षण की आवश्यकता है"
+      },
+      {
+        "en": "Students who are already proficient",
+        "hi": "छात्र जो पहले से प्रवीण हैं"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Remedial teaching provides targeted support to students who have specific learning difficulties, helping them overcome gaps in their language skills through individualized instruction.",
+      "hi": "उपचारात्मक शिक्षण उन छात्रों को लक्षित सहायता प्रदान करता है जिनकी विशिष्ट सीखने की कठिनाइयां हैं, व्यक्तिगत शिक्षण के माध्यम से उनके भाषा कौशल में अंतर को दूर करने में मदद करता है।"
+    },
+    "tags": [
+      "remedial-teaching",
+      "language-difficulties"
+    ]
+  },
+  {
+    "id": "LNG1780439098436212",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following is considered the most effective audio-visual aid for teaching Sanskrit pronunciation?",
+      "hi": "संस्कृत उच्चारण सिखाने के लिए निम्नलिखित में से किसे सबसे प्रभावी श्रव्य-दृश्य सामग्री माना जाता है?"
+    },
+    "options": [
+      {
+        "en": "Blackboard",
+        "hi": "श्यामपट्ट"
+      },
+      {
+        "en": "Language Laboratory",
+        "hi": "भाषा प्रयोगशाला"
+      },
+      {
+        "en": "Textbook",
+        "hi": "पाठ्यपुस्तक"
+      },
+      {
+        "en": "Flashcards",
+        "hi": "फ्लैशकार्ड"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A language laboratory allows students to listen to native or correct pronunciation and record their own voices for comparison and correction.",
+      "hi": "भाषा प्रयोगशाला छात्रों को सही उच्चारण सुनने और तुलना तथा सुधार के लिए अपनी आवाज रिकॉर्ड करने की अनुमति देती है।"
+    },
+    "tags": [
+      "sanskrit-pedagogy",
+      "tlm"
+    ]
+  },
+  {
+    "id": "LNG1780439098436144",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Communicative Approach to language teaching emphasizes:",
+      "hi": "भाषा शिक्षण का संवादात्मक दृष्टिकोण इस पर जोर देता है:"
+    },
+    "options": [
+      {
+        "en": "Memorizing grammar rules",
+        "hi": "व्याकरण नियमों को याद करना"
+      },
+      {
+        "en": "Using language for real-life communication purposes",
+        "hi": "वास्तविक जीवन में संवाद उद्देश्यों के लिए भाषा का उपयोग करना"
+      },
+      {
+        "en": "Translating texts from one language to another",
+        "hi": "एक भाषा से दूसरी भाषा में पाठों का अनुवाद करना"
+      },
+      {
+        "en": "Dictation and rote writing",
+        "hi": "श्रुतलेख और रटकर लिखना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The Communicative Approach focuses on developing the ability to use language effectively in real-world situations, emphasizing meaningful interaction over grammar drills.",
+      "hi": "संवादात्मक दृष्टिकोण वास्तविक दुनिया की स्थितियों में भाषा का प्रभावी ढंग से उपयोग करने की क्षमता विकसित करने पर केंद्रित है, व्याकरण अभ्यासों पर सार्थक बातचीत को प्राथमिकता देता है।"
+    },
+    "tags": [
+      "communicative-approach",
+      "teaching-methods"
+    ]
+  },
+  {
+    "id": "LNG1780439098436107",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Multilingualism in a language classroom should be seen as:",
+      "hi": "भाषा कक्षा में बहुभाषिकता को किस रूप में देखा जाना चाहिए?"
+    },
+    "options": [
+      {
+        "en": "A hindrance",
+        "hi": "एक बाधा"
+      },
+      {
+        "en": "A complex challenge",
+        "hi": "एक जटिल चुनौती"
+      },
+      {
+        "en": "A resource",
+        "hi": "एक संसाधन"
+      },
+      {
+        "en": "An interference",
+        "hi": "एक हस्तक्षेप"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Multilingualism is considered an asset and a resource in language pedagogy.",
+      "hi": "बहुभाषिकता को भाषा शिक्षाशास्त्र में एक संपत्ति और संसाधन माना जाता है।"
+    },
+    "tags": [
+      "multilingualism"
+    ]
+  },
+  {
+    "id": "LNG1780439098436511",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit pedagogy: भाषा-अधिगमस्य कृते किं सर्वाधिकं महत्त्वपूर्णम्?",
+      "hi": "संस्कृत शिक्षाशास्त्र: भाषा-अधिगमस्य कृते किं सर्वाधिकं महत्त्वपूर्णम्?"
+    },
+    "options": [
+      {
+        "en": "पाठ्यपुस्तकम् (Textbook)",
+        "hi": "पाठ्यपुस्तकम्"
+      },
+      {
+        "en": "व्याकरण-नियमाः (Grammar rules)",
+        "hi": "व्याकरण-नियमाः"
+      },
+      {
+        "en": "समृद्ध-भाषिक-परिवेशः (Rich environment)",
+        "hi": "समृद्ध-भाषिक-परिवेशः"
+      },
+      {
+        "en": "परीक्षा (Exam)",
+        "hi": "परीक्षा"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A rich linguistic environment is the most important factor in language learning.",
+      "hi": "आधुनिक रचनावादी शिक्षाशास्त्र के अनुसार भाषा सीखने में समृद्ध भाषिक परिवेश सबसे महत्वपूर्ण कारक है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG1780439098436414",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following is most important in language teaching?",
+      "hi": "भाषा शिक्षण में निम्नलिखित में से क्या सबसे महत्वपूर्ण है?"
+    },
+    "options": [
+      {
+        "en": "Standardized tests",
+        "hi": "मानकीकृत परीक्षण"
+      },
+      {
+        "en": "Language rich environment",
+        "hi": "भाषा समृद्ध परिवेश"
+      },
+      {
+        "en": "Thorough knowledge of grammar rules",
+        "hi": "व्याकरण के नियमों का गहन ज्ञान"
+      },
+      {
+        "en": "Memorizing textbooks",
+        "hi": "पाठ्यपुस्तकों को रटना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A language-rich environment provides natural exposure and opportunities to use the language, which is crucial for language acquisition.",
+      "hi": "एक भाषा समृद्ध परिवेश भाषा के उपयोग के लिए प्राकृतिक अवसर प्रदान करता है, जो भाषा अर्जन के लिए अत्यंत महत्वपूर्ण है।"
+    },
+    "tags": [
+      "hindi-pedagogy",
+      "language-environment"
+    ]
+  },
+  {
+    "id": "LNG1780439098436207",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (What is the main objective of storytelling method?)",
+      "hi": "कथा-श्रवण-विधेः मुख्यम् उद्देश्यं किम्? (कहानी सुनने की विधि का मुख्य उद्देश्य क्या है?)"
+    },
+    "options": [
+      {
+        "en": "मनोरञ्जनम्",
+        "hi": "मनोरञ्जनम् (मनोरंजन)"
+      },
+      {
+        "en": "कल्पनाशक्तेः विकासः",
+        "hi": "कल्पनाशक्तेः विकासः (कल्पना शक्ति का विकास)"
+      },
+      {
+        "en": "विश्रामः",
+        "hi": "विश्रामः (आराम)"
+      },
+      {
+        "en": "अनुशासनम्",
+        "hi": "अनुशासनम् (अनुशासन)"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Storytelling mainly develops imagination and listening comprehension.",
+      "hi": "कहानी सुनना मुख्य रूप से कल्पना शक्ति और श्रवण समझ को विकसित करता है।"
+    },
+    "tags": [
+      "sanskrit",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "LNG1780439098436240",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The main objective of primary level language teaching is:",
+      "hi": "प्राथमिक स्तर पर भाषा शिक्षण का मुख्य उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To make children literary experts",
+        "hi": "बच्चों को साहित्यिक विशेषज्ञ बनाना"
+      },
+      {
+        "en": "To develop independent thinking and expression",
+        "hi": "स्वतंत्र सोच और अभिव्यक्ति का विकास करना"
+      },
+      {
+        "en": "To teach them foreign languages",
+        "hi": "उन्हें विदेशी भाषाएँ सिखाना"
+      },
+      {
+        "en": "To memorize maximum vocabulary",
+        "hi": "अधिकतम शब्दावली याद करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The primary goal is to enable children to express their thoughts freely and logically.",
+      "hi": "प्राथमिक लक्ष्य बच्चों को अपने विचारों को स्वतंत्र रूप से और तार्किक रूप से व्यक्त करने में सक्षम बनाना है।"
+    },
+    "tags": [
+      "hindi-pedagogy",
+      "objectives"
+    ]
+  },
+  {
+    "id": "LNG1780439098436742",
+    "section": "language",
+    "topic": "hindi-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "The main objective of primary level language teaching is:",
+      "hi": "प्राथमिक स्तर पर भाषा शिक्षण का मुख्य उद्देश्य है:"
+    },
+    "options": [
+      {
+        "en": "To make children literary experts",
+        "hi": "बच्चों को साहित्यिक विशेषज्ञ बनाना"
+      },
+      {
+        "en": "To develop independent thinking and expression",
+        "hi": "स्वतंत्र सोच और अभिव्यक्ति का विकास करना"
+      },
+      {
+        "en": "To teach them foreign languages",
+        "hi": "उन्हें विदेशी भाषाएँ सिखाना"
+      },
+      {
+        "en": "To memorize maximum vocabulary",
+        "hi": "अधिकतम शब्दावली याद करना"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The primary goal is to enable children to express their thoughts freely and logically.",
+      "hi": "प्राथमिक लक्ष्य बच्चों को अपने विचारों को स्वतंत्र रूप से और तार्किक रूप से व्यक्त करने में सक्षम बनाना है।"
+    },
+    "tags": [
+      "hindi-pedagogy",
+      "objectives"
+    ]
+  },
+  {
+    "id": "LNG1780439098436174",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit methodology: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?",
+      "hi": "संस्कृत कार्यप्रणाली: भाषा-शिक्षणे आगमन-विधिः (Inductive) इत्यस्य कः अर्थः?"
+    },
+    "options": [
+      {
+        "en": "नियमात् उदाहरणं प्रति (Rule to example)",
+        "hi": "नियमात् उदाहरणं प्रति"
+      },
+      {
+        "en": "उदाहरणात् नियमं प्रति (Example to rule)",
+        "hi": "उदाहरणात् नियमं प्रति"
+      },
+      {
+        "en": "कण्ठस्थीकरणम् (Rote)",
+        "hi": "कण्ठस्थीकरणम्"
+      },
+      {
+        "en": "अनुवादः (Translation)",
+        "hi": "अनुवादः"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Inductive Method proceeds from specific examples to general rules.",
+      "hi": "आगमन विधि विशिष्ट उदाहरणों से सामान्य नियमों की ओर (उदाहरणात् नियमं प्रति) बढ़ती है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  },
+  {
+    "id": "LNG1780439098436849",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Sanskrit pedagogy, the 'Bhandarkar Method' is also known as:",
+      "hi": "संस्कृत शिक्षाशास्त्र में, 'भंडारकर विधि' को इस नाम से भी जाना जाता है:"
+    },
+    "options": [
+      {
+        "en": "Direct Method (Pratyaksha Vidhi)",
+        "hi": "प्रत्यक्ष विधि"
+      },
+      {
+        "en": "Grammar-Translation Method (Vyakaran-Anuvad Vidhi)",
+        "hi": "व्याकरण-अनुवाद विधि"
+      },
+      {
+        "en": "Structural Approach",
+        "hi": "संरचनात्मक उपागम"
+      },
+      {
+        "en": "Pathshala Method",
+        "hi": "पाठशाला विधि"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dr. Ramkrishna Gopal Bhandarkar developed the Grammar-Translation method for teaching Sanskrit to modern students.",
+      "hi": "डॉ. रामकृष्ण गोपाल भंडारकर ने आधुनिक छात्रों को संस्कृत पढ़ाने के लिए व्याकरण-अनुवाद विधि विकसित की थी।"
+    },
+    "tags": [
+      "sanskrit-pedagogy",
+      "teaching-methods"
+    ]
+  },
+  {
+    "id": "LNG1780439098436097",
+    "section": "language",
+    "topic": "lang-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Dyslexia is a learning difficulty primarily associated with:",
+      "hi": "डिस्लेक्सिया एक सीखने की कठिनाई है जो मुख्य रूप से संबंधित है:"
+    },
+    "options": [
+      {
+        "en": "Mathematical calculations",
+        "hi": "गणितीय गणनाओं से"
+      },
+      {
+        "en": "Reading and writing",
+        "hi": "पठन और लेखन से"
+      },
+      {
+        "en": "Physical coordination",
+        "hi": "शारीरिक समन्वय से"
+      },
+      {
+        "en": "Social interaction",
+        "hi": "सामाजिक बातचीत से"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Dyslexia is a specific learning disability that affects reading, writing, and spelling. It is not related to intelligence — children with dyslexia need specialized teaching strategies.",
+      "hi": "डिस्लेक्सिया एक विशिष्ट सीखने की अक्षमता है जो पठन, लेखन और वर्तनी को प्रभावित करती है। यह बुद्धि से संबंधित नहीं है — डिस्लेक्सिया वाले बच्चों को विशेष शिक्षण रणनीतियों की आवश्यकता होती है।"
+    },
+    "tags": [
+      "dyslexia",
+      "learning-disabilities",
+      "high-frequency"
+    ]
+  },
+  {
+    "id": "LNG1780439098436556",
+    "section": "language",
+    "topic": "sanskrit-pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "In Sanskrit teaching: डिस्लेक्सिया (Dyslexia) इत्यनेन कः विकारः सम्बद्धः?",
+      "hi": "संस्कृत शिक्षण में: डिस्लेक्सिया (Dyslexia) इत्यनेन कः विकारः सम्बद्धः?"
+    },
+    "options": [
+      {
+        "en": "पठन-विकारः (Reading)",
+        "hi": "पठन-विकारः"
+      },
+      {
+        "en": "लेखन-विकारः (Writing)",
+        "hi": "लेखन-विकारः"
+      },
+      {
+        "en": "गणितीय-विकारः (Math)",
+        "hi": "गणितीय-विकारः"
+      },
+      {
+        "en": "श्रवण-विकारः (Hearing)",
+        "hi": "श्रवण-विकारः"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Dyslexia is specifically related to a reading disorder.",
+      "hi": "डिस्लेक्सिया विशेष रूप से पठन विकार (पठन-विकारः) से संबंधित है।"
+    },
+    "tags": [
+      "sanskrit"
+    ]
+  }
+]
