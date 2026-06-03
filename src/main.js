@@ -30,6 +30,7 @@ function initApp() {
 
   onRoute((hash) => {
     if (currentCleanup) { currentCleanup(); currentCleanup = null; }
+    document.body.classList.remove('pdf-open');
     const main = document.getElementById('app-main');
     main.innerHTML = '';
     main.className = 'page-transition';
@@ -78,6 +79,7 @@ function updateActiveNav(hash) {
 
 export function refreshApp() {
   if (currentCleanup) { currentCleanup(); currentCleanup = null; }
+  document.body.classList.remove('pdf-open');
   renderHeader(document.getElementById('app-header'));
   renderSidebar(document.getElementById('app-sidebar'));
   renderMobileNav(document.getElementById('mobile-bottom-nav'));

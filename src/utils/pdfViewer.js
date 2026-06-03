@@ -37,24 +37,33 @@ export function setupPdfViewer(container, options = {}) {
 
   if (!modal || !iframe || !modalTitle || !closeBtn) return;
 
-  const isMobile = () => window.matchMedia('(max-width: 768px)').matches;
+  const resolveAssetUrl = (url) => {
+    if (!url) return '#';
+    if (/^(https?:|blob:|data:|about:)/.test(url)) return url;
+    const pathBase = window.location.pathname.endsWith('/')
+      ? window.location.pathname
+      : window.location.pathname.replace(/\/[^/]*$/, '/');
+    const base = import.meta.env.BASE_URL && import.meta.env.BASE_URL !== '/'
+      ? import.meta.env.BASE_URL
+      : pathBase;
+    const cleanBase = base.endsWith('/') ? base : `${base}/`;
+    return new URL(url.replace(/^\//, ''), window.location.origin + cleanBase).toString();
+  };
 
   const openPdf = (url, title) => {
+    const resolvedUrl = resolveAssetUrl(url);
     modalTitle.textContent = title;
     mobileTitle.textContent = title;
-    openLink.href = url;
-    downloadLink.href = url;
-    mobileOpenLink.href = url;
+    openLink.href = resolvedUrl;
+    downloadLink.href = resolvedUrl;
+    mobileOpenLink.href = resolvedUrl;
     iframe.src = 'about:blank';
     modal.style.display = 'flex';
     modal.setAttribute('aria-hidden', 'false');
     document.body.classList.add('pdf-open');
-
-    if (!isMobile()) {
-      requestAnimationFrame(() => {
-        iframe.src = url;
-      });
-    }
+    requestAnimationFrame(() => {
+      iframe.src = resolvedUrl;
+    });
   };
 
   const closePdf = () => {
