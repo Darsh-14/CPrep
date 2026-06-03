@@ -1,0 +1,26 @@
+[
+  {
+    "category": { "en": "CTET Previous Year Questions (Common)", "hi": "CTET पिछले वर्षों के प्रश्न (सामान्य)" },
+    "icon": "📝",
+    "color": "#8b5cf6",
+    "papers": [
+      { "title": { "en": "CTET 2018 Paper 2", "hi": "CTET 2018 पेपर 2" }, "url": "/pyq/2018.pdf" },
+      { "title": { "en": "CTET 2019 Paper 2", "hi": "CTET 2019 पेपर 2" }, "url": "/pyq/2019.pdf" },
+      { "title": { "en": "CTET Dec 2019 Paper 2", "hi": "CTET दिसंबर 2019 पेपर 2" }, "url": "/pyq/Dec_2019.pdf" },
+      { "title": { "en": "CTET 2021 Paper 2", "hi": "CTET 2021 पेपर 2" }, "url": "/pyq/2021.pdf" },
+      { "title": { "en": "CTET 7 Feb 2026 Paper 2", "hi": "CTET 7 फरवरी 2026 पेपर 2" }, "url": "/pyq/pyq_7_Feb_2026.pdf" },
+      { "title": { "en": "CTET Solved Paper", "hi": "CTET हल प्रश्न पत्र" }, "url": "/pyq/Solved_paper.pdf" }
+    ]
+  },
+  {
+    "category": { "en": "CTET Sanskrit PYQs", "hi": "CTET संस्कृत पिछले वर्षों के प्रश्न" },
+    "icon": "🕉️",
+    "color": "#f59e0b",
+    "papers": [
+      { "title": { "en": "CTET 2018 Sanskrit", "hi": "CTET 2018 संस्कृत" }, "url": "/pyq/2018_sanskrit.pdf" },
+      { "title": { "en": "CTET 2019 Sanskrit", "hi": "CTET 2019 संस्कृत" }, "url": "/pyq/2019_sanskrit.pdf" },
+      { "title": { "en": "CTET Dec 2019 Sanskrit", "hi": "CTET दिसंबर 2019 संस्कृत" }, "url": "/pyq/Dec_2019_Sanskrit.pdf" },
+      { "title": { "en": "CTET 2021 Sanskrit", "hi": "CTET 2021 संस्कृत" }, "url": "/pyq/2021_sanskrit.pdf" }
+    ]
+  }
+]

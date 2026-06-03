@@ -1,0 +1,262 @@
+[
+  {
+    "id": "CDP001", "section": "cdp", "topic": "piaget", "difficulty": "medium",
+    "question": { "en": "According to Jean Piaget, a child in the Concrete Operational Stage (7–11 years) is able to:", "hi": "जीन पियाजे के अनुसार, मूर्त संक्रियात्मक अवस्था (7-11 वर्ष) का बच्चा सक्षम होता है:" },
+    "options": [
+      { "en": "Think abstractly about hypothetical situations", "hi": "काल्पनिक स्थितियों के बारे में अमूर्त रूप से सोचना" },
+      { "en": "Perform logical operations on concrete objects", "hi": "मूर्त वस्तुओं पर तार्किक संक्रियाएँ करना" },
+      { "en": "Exhibit animistic thinking", "hi": "सजीवतावादी चिंतन प्रदर्शित करना" },
+      { "en": "Think only through sensory experiences", "hi": "केवल संवेदी अनुभवों से सोचना" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "In the Concrete Operational Stage, children can think logically about concrete events and understand the concept of conservation, but cannot yet think abstractly.", "hi": "मूर्त संक्रियात्मक अवस्था में, बच्चे ठोस घटनाओं के बारे में तार्किक रूप से सोच सकते हैं और संरक्षण की अवधारणा को समझ सकते हैं, लेकिन अभी तक अमूर्त रूप से नहीं सोच सकते।" },
+    "tags": ["cognitive-development", "stages", "high-frequency"]
+  },
+  {
+    "id": "CDP002", "section": "cdp", "topic": "vygotsky", "difficulty": "medium",
+    "question": { "en": "Vygotsky's concept of the Zone of Proximal Development (ZPD) refers to:", "hi": "वायगोत्स्की की निकटतम विकास का क्षेत्र (ZPD) की अवधारणा संदर्भित करती है:" },
+    "options": [
+      { "en": "The stage at which a child can learn independently", "hi": "वह अवस्था जिसमें बच्चा स्वतंत्र रूप से सीख सकता है" },
+      { "en": "The gap between what a child can do alone and with guidance", "hi": "बच्चा अकेले क्या कर सकता है और मार्गदर्शन के साथ क्या कर सकता है के बीच का अंतर" },
+      { "en": "The genetic potential of the child", "hi": "बच्चे की आनुवंशिक क्षमता" },
+      { "en": "The physical development zone of the child", "hi": "बच्चे का शारीरिक विकास क्षेत्र" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "ZPD is the difference between what a learner can do without help and what they can achieve with guidance and encouragement from a skilled partner.", "hi": "ZPD एक शिक्षार्थी बिना सहायता के क्या कर सकता है और एक कुशल साथी के मार्गदर्शन और प्रोत्साहन से क्या प्राप्त कर सकता है, के बीच का अंतर है।" },
+    "tags": ["zpd", "scaffolding", "high-frequency"]
+  },
+  {
+    "id": "CDP003", "section": "cdp", "topic": "kohlberg", "difficulty": "medium",
+    "question": { "en": "At the Post-Conventional level of Kohlberg's moral development, a person's moral reasoning is based on:", "hi": "कोहलबर्ग के नैतिक विकास के उत्तर-परंपरागत स्तर पर, व्यक्ति का नैतिक तर्क आधारित होता है:" },
+    "options": [
+      { "en": "Fear of punishment", "hi": "दंड का भय" },
+      { "en": "Desire for social approval", "hi": "सामाजिक स्वीकृति की इच्छा" },
+      { "en": "Universal ethical principles and justice", "hi": "सार्वभौमिक नैतिक सिद्धांत और न्याय" },
+      { "en": "Obedience to authority figures", "hi": "अधिकारियों की आज्ञाकारिता" }
+    ],
+    "correct": 2,
+    "explanation": { "en": "Post-Conventional morality involves reasoning based on abstract principles of justice, human rights, and individual conscience, beyond societal rules.", "hi": "उत्तर-परंपरागत नैतिकता में न्याय, मानवाधिकार और व्यक्तिगत विवेक के अमूर्त सिद्धांतों पर आधारित तर्क शामिल है, जो सामाजिक नियमों से परे है।" },
+    "tags": ["moral-development", "stages", "high-frequency"]
+  },
+  {
+    "id": "CDP004", "section": "cdp", "topic": "inclusive-education", "difficulty": "easy",
+    "question": { "en": "Inclusive education means:", "hi": "समावेशी शिक्षा का अर्थ है:" },
+    "options": [
+      { "en": "Educating children with disabilities in separate schools", "hi": "विकलांग बच्चों को अलग स्कूलों में शिक्षित करना" },
+      { "en": "Including all learners in the same classroom regardless of abilities", "hi": "क्षमताओं की परवाह किए बिना सभी शिक्षार्थियों को एक ही कक्षा में शामिल करना" },
+      { "en": "Providing special coaching to gifted children only", "hi": "केवल प्रतिभाशाली बच्चों को विशेष कोचिंग प्रदान करना" },
+      { "en": "Grouping students by their intelligence levels", "hi": "छात्रों को उनके बुद्धि स्तर के अनुसार समूहित करना" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "Inclusive education is an approach where all students, including those with disabilities, learn together in the same classrooms with appropriate support.", "hi": "समावेशी शिक्षा एक दृष्टिकोण है जहाँ विकलांग बच्चों सहित सभी छात्र उचित सहायता के साथ एक ही कक्षा में एक साथ सीखते हैं।" },
+    "tags": ["inclusive-education", "high-frequency"]
+  },
+  {
+    "id": "CDP005", "section": "cdp", "topic": "learning-theories", "difficulty": "medium",
+    "question": { "en": "Bandura's Social Learning Theory emphasizes learning through:", "hi": "बंदूरा का सामाजिक अधिगम सिद्धांत किसके माध्यम से सीखने पर जोर देता है:" },
+    "options": [
+      { "en": "Trial and error", "hi": "प्रयास और त्रुटि" },
+      { "en": "Classical conditioning", "hi": "शास्त्रीय अनुबंधन" },
+      { "en": "Observation and imitation of models", "hi": "मॉडलों का अवलोकन और अनुकरण" },
+      { "en": "Operant conditioning and reinforcement", "hi": "सक्रिय अनुबंधन और पुनर्बलन" }
+    ],
+    "correct": 2,
+    "explanation": { "en": "Bandura demonstrated through the Bobo doll experiment that children learn behaviors by observing and imitating others (models), not just through direct reinforcement.", "hi": "बंदूरा ने बोबो डॉल प्रयोग के माध्यम से प्रदर्शित किया कि बच्चे दूसरों (मॉडलों) का अवलोकन और अनुकरण करके व्यवहार सीखते हैं, न कि केवल प्रत्यक्ष पुनर्बलन के माध्यम से।" },
+    "tags": ["bandura", "observational-learning"]
+  },
+  {
+    "id": "CDP006", "section": "cdp", "topic": "nep", "difficulty": "easy",
+    "question": { "en": "The National Education Policy (NEP) 2020 recommends the school education structure as:", "hi": "राष्ट्रीय शिक्षा नीति (NEP) 2020 विद्यालय शिक्षा की संरचना के रूप में अनुशंसा करती है:" },
+    "options": [
+      { "en": "10+2 system", "hi": "10+2 प्रणाली" },
+      { "en": "5+3+3+4 system", "hi": "5+3+3+4 प्रणाली" },
+      { "en": "8+4 system", "hi": "8+4 प्रणाली" },
+      { "en": "6+3+3 system", "hi": "6+3+3 प्रणाली" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "NEP 2020 replaces the 10+2 structure with a 5+3+3+4 curricular structure: Foundation (3–8 yrs), Preparatory (8–11 yrs), Middle (11–14 yrs), Secondary (14–18 yrs).", "hi": "NEP 2020 ने 10+2 संरचना को 5+3+3+4 पाठ्यचर्या संरचना से बदला: बुनियादी (3-8 वर्ष), प्रारंभिक (8-11 वर्ष), मध्य (11-14 वर्ष), माध्यमिक (14-18 वर्ष)।" },
+    "tags": ["nep-2020", "policy"]
+  },
+  {
+    "id": "CDP007", "section": "cdp", "topic": "assessment", "difficulty": "medium",
+    "question": { "en": "Formative assessment is primarily aimed at:", "hi": "रचनात्मक मूल्यांकन का प्राथमिक उद्देश्य है:" },
+    "options": [
+      { "en": "Grading students at the end of the term", "hi": "सत्र के अंत में छात्रों को ग्रेड देना" },
+      { "en": "Providing feedback during the learning process to improve outcomes", "hi": "परिणामों में सुधार के लिए सीखने की प्रक्रिया के दौरान प्रतिक्रिया प्रदान करना" },
+      { "en": "Ranking students in order of merit", "hi": "छात्रों को योग्यता क्रम में रैंक करना" },
+      { "en": "Certifying student achievement for external bodies", "hi": "बाहरी निकायों के लिए छात्र उपलब्धि प्रमाणित करना" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "Formative assessment is 'Assessment FOR Learning' — it provides ongoing feedback during instruction to improve teaching and learning.", "hi": "रचनात्मक मूल्यांकन 'सीखने के लिए मूल्यांकन' है — यह शिक्षण और अधिगम में सुधार के लिए शिक्षण के दौरान निरंतर प्रतिक्रिया प्रदान करता है।" },
+    "tags": ["assessment", "cce", "high-frequency"]
+  },
+  {
+    "id": "CDP008", "section": "cdp", "topic": "piaget", "difficulty": "hard",
+    "question": { "en": "A child who believes that the moon follows them when they walk is demonstrating which Piagetian concept?", "hi": "एक बच्चा जो मानता है कि चंद्रमा चलने पर उसका पीछा करता है, पियाजे की किस अवधारणा को प्रदर्शित कर रहा है?" },
+    "options": [
+      { "en": "Conservation", "hi": "संरक्षण" },
+      { "en": "Egocentrism", "hi": "आत्मकेंद्रिता" },
+      { "en": "Object permanence", "hi": "वस्तु स्थायित्व" },
+      { "en": "Hypothetical-deductive reasoning", "hi": "काल्पनिक-निगमनात्मक तर्क" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "This is an example of egocentrism in the Preoperational Stage, where the child cannot differentiate between their own perspective and that of others.", "hi": "यह पूर्व-संक्रियात्मक अवस्था में आत्मकेंद्रिता का एक उदाहरण है, जहाँ बच्चा अपने दृष्टिकोण और दूसरों के दृष्टिकोण में अंतर नहीं कर सकता।" },
+    "tags": ["cognitive-development", "egocentrism", "high-frequency"]
+  },
+  {
+    "id": "CDP009", "section": "cdp", "topic": "vygotsky", "difficulty": "easy",
+    "question": { "en": "The concept of 'Scaffolding' in Vygotsky's theory refers to:", "hi": "वायगोत्स्की के सिद्धांत में 'पाड़' (Scaffolding) की अवधारणा संदर्भित करती है:" },
+    "options": [
+      { "en": "Building physical structures in classrooms", "hi": "कक्षाओं में भौतिक संरचनाएँ बनाना" },
+      { "en": "Temporary support given to a learner that is gradually removed", "hi": "शिक्षार्थी को दी गई अस्थायी सहायता जो धीरे-धीरे हटा दी जाती है" },
+      { "en": "Permanent assistance provided throughout education", "hi": "शिक्षा के दौरान प्रदान की गई स्थायी सहायता" },
+      { "en": "Punishment used to correct behavior", "hi": "व्यवहार को सुधारने के लिए उपयोग किया गया दंड" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "Scaffolding is the temporary support provided by a more knowledgeable other (MKO) to help a learner accomplish tasks within their ZPD. It is gradually removed as the learner becomes independent.", "hi": "पाड़ (Scaffolding) एक अधिक जानकार व्यक्ति (MKO) द्वारा शिक्षार्थी को उनके ZPD के भीतर कार्य पूरा करने में मदद करने के लिए प्रदान की गई अस्थायी सहायता है। जैसे-जैसे शिक्षार्थी स्वतंत्र होता है, इसे धीरे-धीरे हटा दिया जाता है।" },
+    "tags": ["scaffolding", "zpd", "high-frequency"]
+  },
+  {
+    "id": "CDP010", "section": "cdp", "topic": "learning-theories", "difficulty": "medium",
+    "question": { "en": "Thorndike's Law of Effect states that:", "hi": "थॉर्नडाइक का प्रभाव का नियम कहता है कि:" },
+    "options": [
+      { "en": "Repeated practice strengthens connections", "hi": "बार-बार अभ्यास से संबंध मजबूत होते हैं" },
+      { "en": "Responses followed by satisfaction are strengthened", "hi": "संतोष द्वारा अनुसरित प्रतिक्रियाएँ मजबूत होती हैं" },
+      { "en": "Learning occurs through observation only", "hi": "अधिगम केवल अवलोकन से होता है" },
+      { "en": "A child learns best when physically ready", "hi": "बच्चा सबसे अच्छा तब सीखता है जब वह शारीरिक रूप से तैयार हो" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "The Law of Effect states that responses producing a satisfying effect are more likely to recur, while those producing discomfort are less likely to recur.", "hi": "प्रभाव का नियम कहता है कि संतोषजनक प्रभाव उत्पन्न करने वाली प्रतिक्रियाएँ दोहराई जाने की अधिक संभावना होती हैं, जबकि असुविधा उत्पन्न करने वाली कम संभावना होती हैं।" },
+    "tags": ["thorndike", "laws-of-learning"]
+  },
+  {
+    "id": "CDP011", "section": "cdp", "topic": "gender", "difficulty": "easy",
+    "question": { "en": "Gender is a:", "hi": "जेंडर (लिंग) एक है:" },
+    "options": [
+      { "en": "Biological concept", "hi": "जैविक अवधारणा" },
+      { "en": "Social construct", "hi": "सामाजिक निर्मिति" },
+      { "en": "Genetic trait", "hi": "आनुवंशिक लक्षण" },
+      { "en": "Fixed and unchangeable attribute", "hi": "स्थिर और अपरिवर्तनीय विशेषता" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "Gender is a social construct — it refers to the roles, behaviors, and attributes that a society considers appropriate for men and women. It differs from biological sex.", "hi": "जेंडर एक सामाजिक निर्मिति है — यह उन भूमिकाओं, व्यवहारों और विशेषताओं को संदर्भित करता है जिन्हें समाज पुरुषों और महिलाओं के लिए उपयुक्त मानता है। यह जैविक लिंग से अलग है।" },
+    "tags": ["gender", "social-construct"]
+  },
+  {
+    "id": "CDP012", "section": "cdp", "topic": "intelligence", "difficulty": "medium",
+    "question": { "en": "Howard Gardner's theory of Multiple Intelligences suggests that:", "hi": "हावर्ड गार्डनर का बहुबुद्धि सिद्धांत सुझाव देता है कि:" },
+    "options": [
+      { "en": "Intelligence is a single, general ability measured by IQ tests", "hi": "बुद्धि एक एकल, सामान्य क्षमता है जो IQ परीक्षणों द्वारा मापी जाती है" },
+      { "en": "There are multiple distinct intelligences like linguistic, musical, spatial, etc.", "hi": "भाषाई, संगीतात्मक, स्थानिक आदि जैसी कई अलग-अलग बुद्धियाँ हैं" },
+      { "en": "Intelligence is purely hereditary", "hi": "बुद्धि पूरी तरह आनुवंशिक है" },
+      { "en": "Only logical-mathematical intelligence matters in education", "hi": "शिक्षा में केवल तार्किक-गणितीय बुद्धि मायने रखती है" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "Gardner proposed at least 8 distinct intelligences: Linguistic, Logical-Mathematical, Musical, Spatial, Bodily-Kinesthetic, Interpersonal, Intrapersonal, and Naturalistic.", "hi": "गार्डनर ने कम से कम 8 अलग-अलग बुद्धियाँ प्रस्तावित कीं: भाषाई, तार्किक-गणितीय, संगीतात्मक, स्थानिक, शारीरिक-गतिज, अंतर्वैयक्तिक, अंतःवैयक्तिक, और प्रकृतिवादी।" },
+    "tags": ["intelligence", "multiple-intelligences"]
+  },
+  {
+    "id": "CDP013", "section": "cdp", "topic": "ncf", "difficulty": "medium",
+    "question": { "en": "NCF 2005 recommends that teaching should be focused on:", "hi": "NCF 2005 अनुशंसा करता है कि शिक्षण केंद्रित होना चाहिए:" },
+    "options": [
+      { "en": "Rote memorization and exam preparation", "hi": "रटने और परीक्षा की तैयारी पर" },
+      { "en": "Connecting knowledge to life outside the school", "hi": "ज्ञान को स्कूल के बाहर के जीवन से जोड़ने पर" },
+      { "en": "Strict discipline and obedience", "hi": "सख्त अनुशासन और आज्ञाकारिता पर" },
+      { "en": "Completing the textbook syllabus quickly", "hi": "पाठ्यपुस्तक का पाठ्यक्रम जल्दी पूरा करने पर" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "NCF 2005 emphasizes connecting knowledge to life outside the school, ensuring learning shifts away from rote methods, enriching the curriculum beyond textbooks, and making exams flexible.", "hi": "NCF 2005 ज्ञान को स्कूल के बाहर के जीवन से जोड़ने, सीखने को रटने की विधियों से दूर करने, पाठ्यक्रम को पाठ्यपुस्तकों से परे समृद्ध करने और परीक्षाओं को लचीला बनाने पर जोर देता है।" },
+    "tags": ["ncf-2005", "policy", "high-frequency"]
+  },
+  {
+    "id": "CDP014", "section": "cdp", "topic": "learning-theories", "difficulty": "medium",
+    "question": { "en": "In Pavlov's classical conditioning, the dog salivating at the sound of a bell is an example of:", "hi": "पावलोव के शास्त्रीय अनुबंधन में, घंटी की आवाज पर कुत्ते का लार टपकाना इसका उदाहरण है:" },
+    "options": [
+      { "en": "Unconditioned response", "hi": "अअनुबंधित प्रतिक्रिया" },
+      { "en": "Conditioned response", "hi": "अनुबंधित प्रतिक्रिया" },
+      { "en": "Unconditioned stimulus", "hi": "अअनुबंधित उद्दीपक" },
+      { "en": "Neutral stimulus", "hi": "तटस्थ उद्दीपक" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "The dog's salivation to the bell (which was originally neutral) after conditioning is a Conditioned Response (CR) — a learned reaction to a previously neutral stimulus.", "hi": "अनुबंधन के बाद घंटी (जो मूल रूप से तटस्थ थी) पर कुत्ते का लार टपकाना एक अनुबंधित प्रतिक्रिया (CR) है — एक पूर्व तटस्थ उद्दीपक के प्रति सीखी गई प्रतिक्रिया।" },
+    "tags": ["pavlov", "classical-conditioning"]
+  },
+  {
+    "id": "CDP015", "section": "cdp", "topic": "rte", "difficulty": "easy",
+    "question": { "en": "The Right to Education (RTE) Act 2009 provides free and compulsory education to children aged:", "hi": "शिक्षा का अधिकार (RTE) अधिनियम 2009 किस आयु वर्ग के बच्चों को मुफ्त और अनिवार्य शिक्षा प्रदान करता है:" },
+    "options": [
+      { "en": "3 to 14 years", "hi": "3 से 14 वर्ष" },
+      { "en": "6 to 14 years", "hi": "6 से 14 वर्ष" },
+      { "en": "5 to 16 years", "hi": "5 से 16 वर्ष" },
+      { "en": "6 to 18 years", "hi": "6 से 18 वर्ष" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "RTE Act 2009 makes education a fundamental right for children aged 6 to 14 years (Class I to VIII) and mandates free education in neighborhood schools.", "hi": "RTE अधिनियम 2009 ने 6 से 14 वर्ष (कक्षा I से VIII) के बच्चों के लिए शिक्षा को मौलिक अधिकार बनाया और पड़ोस के स्कूलों में मुफ्त शिक्षा अनिवार्य की।" },
+    "tags": ["rte-2009", "policy"]
+  },
+  {
+    "id": "CDP016", "section": "cdp", "topic": "piaget", "difficulty": "medium",
+    "question": { "en": "Which of the following is a key characteristic of Piaget's pre-operational stage?", "hi": "निम्नलिखित में से कौन पियाजे की पूर्व-संक्रियात्मक अवस्था की एक प्रमुख विशेषता है?" },
+    "options": [
+      { "en": "Abstract thinking", "hi": "अमूर्त सोच" },
+      { "en": "Reversibility of thought", "hi": "विचारों की प्रतिवर्तीता" },
+      { "en": "Centration in thought", "hi": "विचारों में केंद्रीकरण" },
+      { "en": "Hypothetical-deductive reasoning", "hi": "काल्पनिक-निगमनात्मक तर्क" }
+    ],
+    "correct": 2,
+    "explanation": { "en": "Centration is the tendency to focus on only one aspect of a situation at a time, which is characteristic of the pre-operational stage.", "hi": "केंद्रीकरण एक समय में स्थिति के केवल एक पहलू पर ध्यान केंद्रित करने की प्रवृत्ति है, जो पूर्व-संक्रियात्मक अवस्था की विशेषता है।" },
+    "tags": ["piaget", "centration"]
+  },
+  {
+    "id": "CDP017", "section": "cdp", "topic": "vygotsky", "difficulty": "hard",
+    "question": { "en": "According to Lev Vygotsky, what is the primary role of language in cognitive development?", "hi": "लेव वायगोत्स्की के अनुसार, संज्ञानात्मक विकास में भाषा की प्राथमिक भूमिका क्या है?" },
+    "options": [
+      { "en": "Language follows cognitive development", "hi": "भाषा संज्ञानात्मक विकास का अनुसरण करती है" },
+      { "en": "Language is merely a tool for social communication", "hi": "भाषा केवल सामाजिक संचार का एक उपकरण है" },
+      { "en": "Language shapes thought and is essential for complex cognitive functions", "hi": "भाषा विचारों को आकार देती है और जटिल संज्ञानात्मक कार्यों के लिए आवश्यक है" },
+      { "en": "Language hinders independent problem solving", "hi": "भाषा स्वतंत्र समस्या समाधान में बाधा डालती है" }
+    ],
+    "correct": 2,
+    "explanation": { "en": "Vygotsky believed that language is not just for expression, but it fundamentally shapes thought processes (e.g., through private speech).", "hi": "वायगोत्स्की का मानना था कि भाषा केवल अभिव्यक्ति के लिए नहीं है, बल्कि यह मौलिक रूप से विचार प्रक्रियाओं को आकार देती है (जैसे, निजी भाषण के माध्यम से)।" },
+    "tags": ["vygotsky", "language"]
+  },
+  {
+    "id": "CDP018", "section": "cdp", "topic": "inclusive-education", "difficulty": "easy",
+    "question": { "en": "Dyslexia is primarily associated with difficulty in:", "hi": "डिस्लेक्सिया मुख्य रूप से किसमें कठिनाई से जुड़ा है?" },
+    "options": [
+      { "en": "Reading and interpreting words", "hi": "शब्दों को पढ़ने और समझने में" },
+      { "en": "Performing mathematical calculations", "hi": "गणितीय गणनाएँ करने में" },
+      { "en": "Physical coordination", "hi": "शारीरिक समन्वय में" },
+      { "en": "Hearing and speaking", "hi": "सुनने और बोलने में" }
+    ],
+    "correct": 0,
+    "explanation": { "en": "Dyslexia is a specific learning disability that is neurobiological in origin. It is characterized by difficulties with accurate and/or fluent word recognition and by poor spelling and decoding abilities.", "hi": "डिस्लेक्सिया एक विशिष्ट अधिगम अक्षमता है। इसकी विशेषता सटीक और/या धाराप्रवाह शब्द पहचान में कठिनाइयाँ और खराब वर्तनी क्षमता है।" },
+    "tags": ["learning-disability", "dyslexia"]
+  },
+  {
+    "id": "CDP019", "section": "cdp", "topic": "motivation", "difficulty": "medium",
+    "question": { "en": "Intrinsic motivation occurs when a student learns:", "hi": "आंतरिक प्रेरणा तब होती है जब एक छात्र सीखता है:" },
+    "options": [
+      { "en": "To earn a reward from parents", "hi": "माता-पिता से इनाम पाने के लिए" },
+      { "en": "To avoid punishment from the teacher", "hi": "शिक्षक से दंड से बचने के लिए" },
+      { "en": "Because they find the subject genuinely interesting", "hi": "क्योंकि वे विषय को वास्तव में रोचक पाते हैं" },
+      { "en": "To score higher marks than their peers", "hi": "अपने साथियों से अधिक अंक प्राप्त करने के लिए" }
+    ],
+    "correct": 2,
+    "explanation": { "en": "Intrinsic motivation comes from within the individual, driven by personal interest and enjoyment in the task itself, not external rewards.", "hi": "आंतरिक प्रेरणा व्यक्ति के भीतर से आती है, जो बाहरी पुरस्कारों से नहीं, बल्कि कार्य में व्यक्तिगत रुचि और आनंद से प्रेरित होती है।" },
+    "tags": ["motivation"]
+  },
+  {
+    "id": "CDP020", "section": "cdp", "topic": "assessment", "difficulty": "medium",
+    "question": { "en": "Which of the following best describes Continuous and Comprehensive Evaluation (CCE)?", "hi": "निम्नलिखित में से कौन सतत और व्यापक मूल्यांकन (CCE) का सबसे अच्छा वर्णन करता है?" },
+    "options": [
+      { "en": "Evaluating only academic subjects at the end of the year", "hi": "वर्ष के अंत में केवल शैक्षणिक विषयों का मूल्यांकन करना" },
+      { "en": "Evaluating both scholastic and co-scholastic aspects throughout the year", "hi": "वर्ष भर शैक्षिक और सह-शैक्षिक दोनों पहलुओं का मूल्यांकन करना" },
+      { "en": "Taking weekly tests strictly for grading", "hi": "कड़ाई से ग्रेडिंग के लिए साप्ताहिक परीक्षण लेना" },
+      { "en": "Relying purely on standardized external exams", "hi": "पूरी तरह से मानकीकृत बाहरी परीक्षाओं पर निर्भर रहना" }
+    ],
+    "correct": 1,
+    "explanation": { "en": "CCE focuses on the holistic development of the child by continuously assessing both academic (scholastic) and extracurricular (co-scholastic) activities.", "hi": "CCE शैक्षिक (scholastic) और पाठ्येतर (co-scholastic) दोनों गतिविधियों का लगातार आकलन करके बच्चे के समग्र विकास पर ध्यान केंद्रित करता है।" },
+    "tags": ["assessment", "cce"]
+  }
+]
